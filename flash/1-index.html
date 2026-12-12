@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1220">
+<title>أرشيف ألعاب الفلاش — Flash Games Archive</title>
+<meta name="description" content="كتالوج ألعاب فلاش تعمل داخل الصفحة: بحث وتصنيفات، عربي وإنجليزي. الألعاب مستضافة في أرشيف الإنترنت وتعمل بمشغّله، مع ألعاب من صنعنا.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff5c39'/%3E%3Cpath d='M13 9l11 7-11 7z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f6f7fb; --panel:#fff; --ink:#141824; --dim:#5c6577; --line:#e2e6ef;
+  --brand:#ff5c39; --brand-ink:#fff; --chip:#eef1f7; --chip-on:#141824; --chip-on-ink:#fff;
+  --shadow:0 1px 2px rgba(20,24,36,.06),0 6px 18px rgba(20,24,36,.07);
+  --radius:14px;
+}
+html[data-theme="dark"]{
+  --bg:#0e1220; --panel:#171c2c; --ink:#eef1f7; --dim:#9aa4bb; --line:#262d42;
+  --brand:#ff6f4d; --brand-ink:#141824; --chip:#222941; --chip-on:#eef1f7; --chip-on-ink:#141824;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink);
+  font:16px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;
+  -webkit-text-size-adjust:100%;
+}
+a{color:inherit}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:10px;height:60px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.brand .mark{width:28px;height:28px;border-radius:8px;background:var(--brand);display:grid;place-items:center;flex:0 0 auto}
+.brand .mark svg{width:16px;height:16px}
+.brand small{display:block;font-weight:500;font-size:11px;color:var(--dim);line-height:1.1}
+.top .spacer{flex:1}
+.iconbtn{border:1px solid var(--line);background:var(--panel);border-radius:10px;height:36px;min-width:40px;padding:0 10px;cursor:pointer;font-weight:700;font-size:13px;display:inline-flex;align-items:center;gap:6px}
+.iconbtn:hover{border-color:var(--brand)}
+.iconbtn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{padding:26px 0 6px}
+.hero h1{font-size:clamp(24px,4.6vw,38px);line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--dim);max-width:62ch}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.badge{font-size:12.5px;font-weight:600;background:var(--chip);border-radius:999px;padding:5px 11px;color:var(--dim)}
+.badge b{color:var(--ink)}
+
+/* search + chips */
+.controls{margin:18px 0 6px;display:flex;flex-direction:column;gap:12px}
+.searchrow{display:flex;gap:8px;flex-wrap:wrap}
+.search{position:relative;flex:1 1 260px;min-width:0}
+.search input{
+  width:100%;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--panel);
+  padding-inline-start:42px;padding-inline-end:12px;font-size:16px;color:var(--ink);box-shadow:var(--shadow)
+}
+.search input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.search .mag{position:absolute;inset-inline-start:13px;top:50%;transform:translateY(-50%);color:var(--dim);pointer-events:none}
+select.sort{height:46px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:0 10px;font-size:14px;box-shadow:var(--shadow)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.chip{white-space:nowrap;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:600;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--chip-on);color:var(--chip-on-ink);border-color:transparent}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.count{font-size:13px;color:var(--dim);margin:2px 2px 0}
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(154px,1fr));gap:14px;margin:14px 0 8px;padding:0;list-style:none}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);cursor:pointer;text-align:start;padding:0;display:flex;flex-direction:column;width:100%}
+.card:hover{border-color:var(--brand)}
+.card:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.thumb{aspect-ratio:4/3;background:var(--chip);overflow:hidden;position:relative}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb .ph{position:absolute;inset:0;display:grid;place-items:center;font-size:26px;color:var(--dim)}
+.card .body{padding:9px 11px 11px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card .t{font-size:14px;font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:0}
+.card .m{font-size:11.5px;color:var(--dim);display:flex;gap:6px;align-items:center;margin-top:auto}
+.dot{width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.6}
+
+/* original games */
+.section{margin:34px 0}
+.section h2{font-size:20px;margin:0 0 4px;letter-spacing:-.01em}
+.section .sub{color:var(--dim);margin:0 0 14px;font-size:14px}
+.ogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.ocard{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px;text-align:start;cursor:pointer;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px}
+.ocard:hover{border-color:var(--brand)}
+.ocard .ico{font-size:22px;line-height:1}
+.ocard b{font-size:15px}
+.ocard span{font-size:13px;color:var(--dim)}
+
+/* panels */
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.panel h3{margin:0 0 8px;font-size:16px}
+.panel p{margin:0 0 10px;color:var(--dim);font-size:14px}
+.panel ul{margin:0;padding-inline-start:20px;color:var(--dim);font-size:14px}
+.panel li{margin:4px 0}
+.drop{border:2px dashed var(--line);border-radius:12px;padding:18px;text-align:center;color:var(--dim);cursor:pointer;font-size:14px}
+.drop.over{border-color:var(--brand);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--panel);border-radius:11px;padding:9px 14px;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none}
+.btn:hover{border-color:var(--brand)}
+.btn.primary{background:var(--brand);border-color:transparent;color:var(--brand-ink)}
+
+/* game page */
+.gamehead{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;margin:20px 0 12px}
+.gamehead h1{font-size:clamp(19px,3.4vw,26px);margin:0;letter-spacing:-.01em;flex:1 1 240px}
+.crumb{font-size:13px;color:var(--dim);margin:14px 0 0}
+.player{position:relative;background:#000;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;box-shadow:var(--shadow);direction:ltr}
+.player iframe{width:calc(100% / var(--zoom,1));height:calc(100% / var(--zoom,1));border:0;display:block;transform:scale(var(--zoom,1));transform-origin:top left}
+.zoombar{display:flex;gap:8px;align-items:center;margin:0 0 10px;font-size:13px;color:var(--dim)}
+.zoombar button{height:32px;padding:0 11px;border-radius:9px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-weight:700;font-size:13px}
+.zoombar button:hover{border-color:var(--brand)}
+.player .loading{position:absolute;inset:0;display:grid;place-items:center;color:#c9d1e4;font-size:14px;pointer-events:none}
+.source{margin:12px 0 0;font-size:13.5px;color:var(--dim);border-inline-start:3px solid var(--brand);padding-inline-start:11px}
+.source a{color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+
+/* original game stage */
+.stage{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:12px;box-shadow:var(--shadow)}
+.stage canvas{width:100%;height:auto;max-width:420px;margin:0 auto;display:block;border-radius:10px;background:#0b1020;touch-action:none}
+.stage .hud{display:flex;gap:14px;justify-content:center;font-size:14px;font-weight:700;margin-bottom:10px;flex-wrap:wrap}
+.stage .hud span{color:var(--dim);font-weight:600}
+.pad{display:grid;grid-template-columns:repeat(3,54px);grid-template-rows:repeat(2,48px);gap:6px;justify-content:center;margin-top:12px}
+.pad button{border:1px solid var(--line);background:var(--chip);border-radius:10px;font-size:18px;cursor:pointer}
+.pad button:active{background:var(--brand);color:var(--brand-ink)}
+.memgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:420px;margin:0 auto}
+.memcard{aspect-ratio:1;border-radius:10px;border:1px solid var(--line);background:var(--chip);font-size:26px;display:grid;place-items:center;cursor:pointer;user-select:none;transition:transform .12s}
+.memcard.up{background:var(--panel)}
+.memcard.done{opacity:.45;cursor:default}
+.hint{font-size:13px;color:var(--dim);text-align:center;margin-top:10px}
+
+/* footer */
+footer{margin:40px 0 30px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+footer p{margin:6px 0}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px}
+@media (max-width:520px){
+  .grid{grid-template-columns:repeat(auto-fill,minmax(136px,1fr));gap:10px}
+  .hero{padding-top:18px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#/">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 5l11 7-11 7z" fill="#fff"/></svg></span>
+      <span id="brandText">أرشيف ألعاب الفلاش<small id="brandSub">يعمل داخل الصفحة</small></span>
+    </a>
+    <span class="spacer"></span>
+    <button class="iconbtn" id="langBtn" type="button" aria-label="Language">EN</button>
+    <button class="iconbtn" id="themeBtn" type="button" aria-label="Theme">🌙</button>
+  </div>
+</header>
+
+<main class="wrap" id="view" tabindex="-1"></main>
+
+<footer class="wrap" id="foot"></footer>
+
+<script>
+(function(){
+"use strict";
+
+/* ---------- data ---------- */
+var GAMES = [{"id":"the-binding-of-isaac_202111","title":"The Binding Of Isaac: Wrath of the Lamb","cat":"action","tags":["game"],"dl":220841,"year":2012,"creator":"Edmund McMillen"},{"id":"cannibals-missioneries","title":"Cannibals & Missioneries","cat":"action","tags":["flash games"],"dl":121098,"year":2001,"creator":"Plastelina Logic Games"},{"id":"candy-bar-adventure-1","title":"Firey's Candy Bar Adventure","cat":"puzzle","tags":["firey couldn't open the candy bar wrap","but match can find us? game along and find out."],"dl":86698,"year":2009,"creator":"Jacknjellify"},{"id":"mutilate-a-doll-2_202011","title":"Mutilate-a-Doll 2","cat":"action","tags":["rava games","old","flash game","mutilate-a-doll"],"dl":74463,"year":"","creator":"Rava Games"},{"id":"impossible-quiz-deluxe-newgrounds","title":"Impossible Quiz Deluxe Newgrounds","cat":"puzzle","tags":["impossible quiz","newgrounds","flash game"],"dl":61239,"year":"","creator":"Splapp-Me-Do"},{"id":"owata","title":"The Big Adventure of Owata's Life","cat":"adventure","tags":["the big adventure of owata's life","the big adventure of owatas life","flash game","ゲーム"],"dl":57781,"year":"","creator":"King Soukutu"},{"id":"madness-project-nexus-classic","title":"Madness: Project Nexus Classic","cat":"arcade","tags":["newground","flash games","madness","madness combat"],"dl":53634,"year":"","creator":"Krinkles"},{"id":"flash_625-sandwich-stacker","title":"625 Sandwich Stacker","cat":"arcade","tags":["lilo and stitch","flash game","video game","arcade game"],"dl":44952,"year":"","creator":"The Walt Disney Company"},{"id":"saisen","title":"Reimu's Donation Box","cat":"action","tags":["touhou","touhou project","flash game"],"dl":43645,"year":"","creator":"Team Shanghai Alice"},{"id":"family-crisis","title":"Family Crisis","cat":"action","tags":["flash games"],"dl":40795,"year":2004,"creator":"Plastelina Logic Games"},{"id":"minecraft-tower-defence-2","title":"Minecraft Tower Defence 2","cat":"strategy","tags":["microwave games","minecraft","games","flash games"],"dl":40633,"year":"","creator":"Microwave Games"},{"id":"the-last-stand-union-city","title":"The Last Stand Union City","cat":"shooting","tags":["armor games","flashgames","ruffle.rs","emulation"],"dl":39791,"year":2011,"creator":"Con Artists"},{"id":"dragracerv3_202012","title":"Drag Racer V3","cat":"racing","tags":["flash games","drag racer","phantom games"],"dl":38377,"year":2006,"creator":"Phantom Games"},{"id":"flash_papaspizzeria","title":"Papa's Pizzeria","cat":"kids","tags":["flash games"],"dl":37861,"year":2007,"creator":"Flipline Studios"},{"id":"my-new-room","title":"My New Room","cat":"kids","tags":["room makeover","girlsgogames","flash game","game"],"dl":34460,"year":"","creator":"GirlsGoGames"},{"id":"pacman_flash_202011","title":"Pacman","cat":"arcade","tags":["game","arcade","pacman","waka-waka-waka"],"dl":32791,"year":"","creator":"www.neave.com"},{"id":"htf_fireescape","title":"Fire Escape","cat":"puzzle","tags":["happy tree friends","game"],"dl":32562,"year":2009,"creator":"Mondo Media"},{"id":"meetthezoopals","title":"Meet the ZooPals","cat":"action","tags":["meet the zoopals","meet","the","zoopals"],"dl":32499,"year":2004,"creator":"Hefty Brands"},{"id":"social-interaction-trainer-flash","title":"Social Interaction Trainer","cat":"action","tags":["social interaction trainer","flash game","video game","videogame"],"dl":31142,"year":2014,"creator":"PiGPEN"},{"id":"flash_therightmix","title":"The Right Mix","cat":"action","tags":["flash games","drink mixes","funny","alcoholic"],"dl":28788,"year":"","creator":"Liquid Light Group"},{"id":"amazing_sonic_scene_creator_2","title":"Amazing Sonic Scene Creator 2","cat":"action","tags":["sonic the hedgehog","sonic","flash game"],"dl":27991,"year":2007,"creator":"ChaosCriticisor"},{"id":"angry-birds-online_202312","title":"Angry Birds Online","cat":"action","tags":["angry birds","swf","flash games"],"dl":27790,"year":2018,"creator":"GreenHD"},{"id":"swords-and-sandals-v-1.1.0","title":"Swords and Sandals: Gladiator (v 1.1.0)","cat":"puzzle","tags":["swords and sandals","game","flash game"],"dl":25930,"year":2006,"creator":"hechaos"},{"id":"germinator","title":"Germinator","cat":"kids","tags":["fetch! with ruff ruffman","ruff ruffman","flash game","pbs"],"dl":24227,"year":"","creator":"PBS Kids"},{"id":"bang-boom-splat-swf","title":"Bang, Boom, Splat!","cat":"action","tags":["eddsworld","edd gould","flash game","video game"],"dl":23841,"year":2008,"creator":"Eddsworld"},{"id":"burger-tycoon","title":"Burger Tycoon","cat":"strategy","tags":["business management","politics","tycoon","flash game"],"dl":23319,"year":2008,"creator":"Molleindustria"},{"id":"wolf-sheep-cabbage","title":"Wolf Sheep & Cabbage","cat":"action","tags":["flash games"],"dl":22418,"year":2002,"creator":"Plastelina Logic Games"},{"id":"samurai-jack","title":"Samurai Jack: Code of the Samurai","cat":"action","tags":["samurai jack","game"],"dl":22354,"year":"","creator":"Cartoon Network"},{"id":"pony-creator_202202","title":"Pony Creator Full Version by General Zoi","cat":"kids","tags":["my little pony","flash games","my little pony: friendship is magic","deviantart"],"dl":22177,"year":2011,"creator":"General Zoi"},{"id":"htf_milkpong","title":"Happy Tree Friends - Milk Pong","cat":"arcade","tags":["happy tree friends","game"],"dl":21553,"year":2009,"creator":"Mondo Media"},{"id":"sonic-smash-bros_flash","title":"Sonic Smash Bros","cat":"action","tags":["sonic the hedgehog","super smash bros","sonic","flash game"],"dl":21496,"year":2007,"creator":"X2I"},{"id":"the-glass-slipper-ball-storybook","title":"The Glass Slipper Ball Storybook","cat":"kids","tags":["playhouse disney","disney","little einsteins","flash game"],"dl":20059,"year":"","creator":"Buena Vista Television"},{"id":"dragon-maker_flash","title":"Dragon Maker","cat":"kids","tags":["deviantart","game","dress-up"],"dl":20039,"year":2011,"creator":"Wyndbain"},{"id":"cirno_lamune","title":"Cirno's Ramune Burst","cat":"action","tags":["touhou","touhou project","flash game","clairvoyance"],"dl":19987,"year":2010,"creator":"Clairvoyance"},{"id":"ruff-bb-smoothie-6","title":"Smoothie Operator","cat":"kids","tags":["fetch! with ruff ruffman","ruff ruffman","flash game","pbs"],"dl":19253,"year":"","creator":"PBS Kids"},{"id":"dadnme","title":"Dad n Me","cat":"action","tags":["game"],"dl":18618,"year":"","creator":""},{"id":"gdbr_20210915","title":"Godzilla Daikaiju Battle Royale (Flash Version)","cat":"action","tags":["godzilla","kaiju","adobe flash","flash game"],"dl":18060,"year":"","creator":"AWM Studio Productions LLC"},{"id":"questionaut","title":"Questionaut","cat":"adventure","tags":["questionaut","amanita design","game","swf"],"dl":17808,"year":2008,"creator":"Amanita Design"},{"id":"flash_candymachinedeluxe","title":"Ed Edd n' Eddy: Candy Machine Deluxe","cat":"kids","tags":["ed edd n' eddy","cartoon network","flash games","online games"],"dl":17642,"year":"","creator":"Cartoon Network"},{"id":"htf_potato","title":"Happy Tree Friends - Hot Potato","cat":"action","tags":["happy tree friends","game"],"dl":17287,"year":2008,"creator":"Christian Gull"},{"id":"flash_shanghai-dynasty","title":"Shanghai Dynasty","cat":"action","tags":["game","shanghai"],"dl":17260,"year":"","creator":""},{"id":"adobeflash-supermario63","title":"Super Mario 63","cat":"action","tags":["mario","super mario 63. nintendo","newgrounds","adobe flash"],"dl":16903,"year":2009,"creator":"Runouw"},{"id":"blaze-the-cat-dress-up","title":"Blaze The Cat Dress Up","cat":"kids","tags":["blaze the cat","sonic the hedgehog","sonic","dess up"],"dl":16012,"year":2009,"creator":"NANOjam"},{"id":"pico_vs_uberkids_flash","title":"Pico vs. Uberkids","cat":"kids","tags":["animation","violence","game","edgy"],"dl":15939,"year":2000,"creator":"Tom Fulp"},{"id":"skittys-sonic-character-maker","title":"Retro Sonic Character Maker","cat":"arcade","tags":["sonic the hedgehog","sonic","character maker","flash game"],"dl":15466,"year":2010,"creator":"Skittycat"},{"id":"strike-force-heros-3-v-20.8k","title":"Strike Force Heros 3","cat":"adventure","tags":["strike force heros","ruffle","video games","action"],"dl":14979,"year":2015,"creator":"Sky9 Games"},{"id":"sonic-boom-amy-rose-dress-up","title":"Sonic Boom Amy Rose Dress Up","cat":"kids","tags":["amy rose","sonic the hedgehog","sonic","adobe flash"],"dl":14752,"year":2017,"creator":"StarSue.net"},{"id":"papa-louie-3-game","title":"Papa Louie 3","cat":"adventure","tags":["ruffle","video game","action","adventure"],"dl":14185,"year":"","creator":"Flipline Studios"},{"id":"jojos-big-top-find-and-go-meet","title":"JoJo's Big Top Find and Go-Meet","cat":"kids","tags":["playhouse disney","disney","jojo's circus","game"],"dl":13954,"year":"","creator":"Buena Vista Television"},{"id":"papas-donuteria-game","title":"Papa's Donuteria","cat":"kids","tags":["video game","ruffle","papa's games","papa louie arcade"],"dl":13809,"year":2019,"creator":"Flipline Studios"},{"id":"mariocart","title":"Mario Cart","cat":"racing","tags":["mario","mario kart","mario flash game","mario cart"],"dl":13648,"year":2012,"creator":"KillHours"},{"id":"sonic-girls-dress-up","title":"Sonic Girls Dress Up","cat":"kids","tags":["sonic the hedgehog","sonic","flash game","video game"],"dl":13568,"year":2009,"creator":"WendyAtticus"},{"id":"minecraft-tower-defence_202311","title":"Minecraft Tower Defence","cat":"strategy","tags":["minecraft","flash game","flash games","mc"],"dl":13411,"year":2011,"creator":"Microwave Games"},{"id":"mahjong_202011","title":"Mahjong","cat":"strategy","tags":["game","mahjong"],"dl":13001,"year":"","creator":""},{"id":"coaster_KB14","title":"WHOAHler Coaster","cat":"kids","tags":["fetch! with ruff ruffman","ruff ruffman","flash game","pbs"],"dl":12005,"year":"","creator":"PBS Kids"},{"id":"impossible-quiz-demo","title":"Impossible Quiz Demo","cat":"puzzle","tags":["impossible quiz","flash game"],"dl":11376,"year":"","creator":""},{"id":"pixelspix","title":"Pixelspix (Lazytown Flash Game)","cat":"kids","tags":["lazytown","pixelspix","flash games","video games"],"dl":11344,"year":2005,"creator":"Viacom, Nick Jr."},{"id":"where-is-spot","title":"Where is Spot?","cat":"kids","tags":["playhouse disney","disney","rolie polie olie","game"],"dl":11219,"year":"","creator":"Buena Vista Television"},{"id":"axifer_billiards","title":"Axifer Billiards","cat":"sports","tags":["billiards","flash game","axifer billiards"],"dl":11102,"year":"","creator":"Axifer"},{"id":"bunnibunni","title":"Bunni: How We First Met","cat":"adventure","tags":["bunni","quest","game"],"dl":11027,"year":2009,"creator":"LunaDrift"},{"id":"a-circus-town-wedding","title":"JoJo's A Circus Town Wedding","cat":"kids","tags":["playhouse disney","disney","jojo's circus","flash game"],"dl":11014,"year":"","creator":"Buena Vista Television"},{"id":"pink-tac-toe-1558007343","title":"Pink-Tac-Toe","cat":"kids","tags":["my little pony","mlp","fim","friendship is magic"],"dl":10876,"year":2015,"creator":"Drud14, Drud"},{"id":"quest-for-bacon-swf","title":"Quest For Bacon","cat":"adventure","tags":["eddsworld","edd gould","flash game","video game"],"dl":10841,"year":2006,"creator":"Edd Gould"},{"id":"cirno-training","title":"Math Brain Training to become ⑨ Cirno","cat":"puzzle","tags":["touhou project","touhou","flash game","touhou game"],"dl":10546,"year":"","creator":"yu-ki"},{"id":"cartoon_cove_mini_golf","title":"Cartoon Cove Mini Golf","cat":"sports","tags":["cartoon","cartoon network","flash game","mini golf"],"dl":10479,"year":"","creator":"Cartoon Network"},{"id":"elevators-logic","title":"Elevators Logic","cat":"puzzle","tags":["flash games"],"dl":10344,"year":2001,"creator":"Plastelina Logic Games"},{"id":"farm-fresh-stanley","title":"Farm Fresh Stanley","cat":"kids","tags":["playhouse disney","disney","stanley","game"],"dl":10178,"year":"","creator":"Buena Vista Television"},{"id":"swords-and-sandals-2_flash","title":"Swords and Sandals 2","cat":"puzzle","tags":["swords and sandals","game","flash game"],"dl":9955,"year":2006,"creator":"hechaos"},{"id":"terrific-spongebob-darts","title":"Terrific Spongebob Darts","cat":"sports","tags":["spongebob","game","bootleg"],"dl":9827,"year":2013,"creator":"Acool.com"},{"id":"sweet-ride","title":"Sweet Ride Skate","cat":"sports","tags":["happy tree friends","game"],"dl":9536,"year":2006,"creator":"CartoonStar"},{"id":"trollface-quest","title":"Trollface Quest","cat":"adventure","tags":["trollface","quest. flash","games"],"dl":9353,"year":"","creator":"Coolbuddy, PPLLAAYY"},{"id":"tetris_20201126","title":"Tetris","cat":"puzzle","tags":["tetris","game"],"dl":8786,"year":"","creator":""},{"id":"stark-tower-defense","title":"Stark Tower Defense","cat":"strategy","tags":["superhero squad","retro","game"],"dl":8729,"year":2010,"creator":"Game by SoapCreative"},{"id":"bad_ice_cream","title":"Bad Ice Cream","cat":"arcade","tags":["arcade","2 players","1 player","flash game"],"dl":8312,"year":2011,"creator":"Nitrome"},{"id":"planetracer","title":"Planet Racer","cat":"racing","tags":["planet racer","planet","racer","freeonlinegames.com"],"dl":8091,"year":"","creator":"freeonlinegames.com"},{"id":"adobeflash-technotennis","title":"My Life as a Teenage Robot: Techno Tennis","cat":"sports","tags":["adobe flash","nick","nickelodeon","teenage robot"],"dl":7964,"year":"","creator":""},{"id":"the-visitor_flash","title":"The Visitor","cat":"puzzle","tags":["newgrounds","reemus","game","flash game"],"dl":7893,"year":2007,"creator":"Zeebarf"},{"id":"wireless-quest","title":"Hannah Montana: Wireless Quest","cat":"adventure","tags":["hannah montana","flash game"],"dl":7772,"year":"","creator":"Disney"},{"id":"flash_homesheephome","title":"Home Sheep Home","cat":"puzzle","tags":["video games","shaun the sheep","puzzle","platformer"],"dl":7349,"year":2010,"creator":"Aardman Animations"},{"id":"game-over-gopher","title":"Game Over Gopher","cat":"strategy","tags":["flashgame","gopher","carrot","education"],"dl":7268,"year":2012,"creator":"Math Snacks"},{"id":"whtbb","title":"Who Has The Biggest Brain?","cat":"puzzle","tags":["playfish","facebook","game","old"],"dl":7159,"year":2009,"creator":"PlayFish"},{"id":"space_invaders_flash","title":"Space Invaders","cat":"shooting","tags":["game","arcade","space invaders"],"dl":7026,"year":"","creator":"www.neave.com"},{"id":"aventura-monica_flash","title":"Mônica no mundo perdido","cat":"adventure","tags":["games","turma da mônica","platformer"],"dl":6907,"year":2013,"creator":"cartoon network"},{"id":"adobeflash-pacman","title":"Flash Pacman","cat":"arcade","tags":["pacman","fangame","flash game","video game"],"dl":6792,"year":"","creator":""},{"id":"age-of-war-3","title":"Age Of War 3","cat":"shooting","tags":["swf","games","adobe flash","flash games"],"dl":6733,"year":"","creator":""},{"id":"adventure-time-princess-maker","title":"Adventure Time Princess Maker","cat":"adventure","tags":["adventure time","character maker","video game","dress up"],"dl":6682,"year":2012,"creator":"spacecoma"},{"id":"ageofwar2_202401","title":"Age of War 2","cat":"shooting","tags":["adobe flash","swf","games"],"dl":6656,"year":2010,"creator":"Louissi"},{"id":"the-batman-cobblebot-caper","title":"The Batman: The Cobblebot Caper","cat":"adventure","tags":["the batman","game","retro","retrogaming"],"dl":6645,"year":2004,"creator":"Cartoon Network"},{"id":"sonic-rpg-10","title":"Sonic RPG 10","cat":"adventure","tags":["sonic rpg","rpg","sonic","flash games"],"dl":6587,"year":"","creator":""},{"id":"connect-the-dots_202107","title":"Connect the Dots","cat":"puzzle","tags":["playhouse disney","disney","rolie polie olie","game"],"dl":6488,"year":"","creator":"Buena Vista Television"},{"id":"mini-golf","title":"Mini Golf","cat":"sports","tags":["game","golf"],"dl":6453,"year":"","creator":""},{"id":"zoopalsmemorygame","title":"ZooPals Memory Game","cat":"puzzle","tags":["zoopals memory game","zoopals","memory","game"],"dl":6400,"year":2004,"creator":"Hefty Brands"},{"id":"adobeflash-ultimateflashsonic","title":"Ultimate Flash Sonic","cat":"adventure","tags":["sonic","sega","ultimate flash","flash game"],"dl":6364,"year":2004,"creator":"Dennis-Gid"},{"id":"connect-the-letters","title":"Connect the Letters","cat":"puzzle","tags":["playhouse disney","disney","the book of pooh","game"],"dl":6196,"year":"","creator":"Buena Vista Television"},{"id":"btd5-dat_20231125","title":"Bloons Tower Defense 5","cat":"strategy","tags":["ninja kiwi","games","tower defense","flash games"],"dl":6081,"year":2011,"creator":"Ninja Kiwi"},{"id":"laser-training","title":"Laser Training","cat":"shooting","tags":["happy tree friends","game"],"dl":6026,"year":2005,"creator":"CartoonStar"},{"id":"stupidella","title":"Stupidella","cat":"adventure","tags":["stupidella","quest","games"],"dl":5990,"year":2012,"creator":"Pitergames, Newgrounds"},{"id":"zoopalsmismatchgame","title":"ZooPals Mismatch Game","cat":"puzzle","tags":["zoopals mismatch game","zoopals","mismatch","game"],"dl":5906,"year":2004,"creator":"Hefty Brands"},{"id":"bad_ice_cream_3","title":"Bad Ice Cream 3","cat":"arcade","tags":["arcade","2 players","1 player","flash game"],"dl":5767,"year":2014,"creator":"Nitrome"},{"id":"adventure-jinx-minx-tower-escape","title":"Jinx & Minx's Tower Escape","cat":"puzzle","tags":["flash game","adventure","halloween"],"dl":5706,"year":"","creator":"JMKit"},{"id":"annoying-orange-escape-from-dr.-fruitenstein","title":"Annoying Orange: Escape From Dr. Fruitenstein","cat":"puzzle","tags":["annoying orange","flash game","game","cartoon"],"dl":5703,"year":"","creator":"Cartoon Network"},{"id":"nightmares_adventures4","title":"Nightmares the Adventures 4: The Stolen Souvenirs of Rob.R","cat":"puzzle","tags":["adventure","puzzle","horror","kid's games"],"dl":5658,"year":2008,"creator":"Sarbakan, Inc / KOL"},{"id":"cactus-mccoy-2","title":"Cactus Mccoy 2","cat":"adventure","tags":["flash games","video game","action","adventure"],"dl":5642,"year":2011,"creator":"Flipline Studios"},{"id":"vulpin-adventure","title":"Vulpin Adventure","cat":"adventure","tags":["flash game","deviantart","vulpin adventure","vulpin"],"dl":5470,"year":2011,"creator":"Firequill"},{"id":"sonic-rpg-eps-1-part-1","title":"Sonic RPG: Ep 1 Part 1","cat":"adventure","tags":["fangame","sonic","sonic the hedgehog","sonic rpg"],"dl":5446,"year":"","creator":""},{"id":"flash_happy-pill","title":"Happy Pill Game","cat":"puzzle","tags":["shockwave","game","happy pill game","puzzle"],"dl":5419,"year":"","creator":""},{"id":"nightmares_adventures1","title":"Nightmares the Adventures 1: Broken Bone's Complaint","cat":"puzzle","tags":["adventure","puzzle","horror","kid's games"],"dl":5402,"year":2008,"creator":"Sarbakan, Inc / KOL"},{"id":"sky_20230204","title":"Little Einstein's: The Great Sky Race","cat":"racing","tags":["shockwave","game","little einstein's","little"],"dl":5401,"year":"","creator":"Disney"},{"id":"flash_SpongeBob_bcbowling","title":"Spongebob Squarepants: B.C. Bowling","cat":"sports","tags":["spongebob","squarepants","bowling","nickelodeon"],"dl":5350,"year":"","creator":"Nick Arcade"},{"id":"bloons-tower-defense-3_202201","title":"Bloons Tower Defense 3","cat":"strategy","tags":["flash games","bloons td 3","bloons","bloons tower defense"],"dl":5307,"year":"","creator":""},{"id":"adobeflash-crazyfrogfootball","title":"Crazy Frog Football","cat":"sports","tags":["jamster","crazy frog","crazyfrog","axel f"],"dl":5281,"year":"","creator":"Jamster"},{"id":"khan-kluay-the-last-battle","title":"Khan Kluay: The Last Battle","cat":"arcade","tags":["khan kluay the last battle","khan kluay","khan","kluay"],"dl":5188,"year":2006,"creator":"Kantana Animation"},{"id":"pjinns_donkey_kong2","title":"Donkey Kong II Game & Watch SWF","cat":"strategy","tags":["donkey kong","donkey kong ii","donkey kong 2","mario"],"dl":5114,"year":2001,"creator":"Reinier Feijen"},{"id":"hannah-montana-rockstar-fashion-challenge","title":"Hannah Montana: Rockstar Fashion Challenge","cat":"puzzle","tags":["hannah montana","disney","disney channel","swf"],"dl":4621,"year":"","creator":"Disney Channel"},{"id":"gunmayhem","title":"Gun Mayhem 1","cat":"shooting","tags":["guns","swf","games","flash games"],"dl":4468,"year":"","creator":"Kevin Gu"},{"id":"kingdom-rush-frontie-15717","title":"Kingdom Rush Frontiers","cat":"strategy","tags":["swf","flash games","armor games","swf"],"dl":4326,"year":"","creator":"Armor Games"},{"id":"octopus_gnw_ver1","title":"Octopus Game & Watch SWF","cat":"strategy","tags":["octopus","octopus g&w","game & watch","game and watch"],"dl":4055,"year":"","creator":"Shojijo"}];
+var CATS = ["action","puzzle","adventure","kids","arcade","strategy","sports","shooting","racing"];
+var IA = "https://archive.org";
+
+var T = {
+  ar: {
+    brand:"أرشيف ألعاب الفلاش", brandSub:"يعمل داخل الصفحة",
+    h1:"ألعاب الفلاش القديمة تشتغل هنا من جديد",
+    lede:"الكتالوج يعرض ألعاب الفلاش المحفوظة في أرشيف الإنترنت ويشغّلها داخل الصفحة بمشغّل أرشيف الإنترنت نفسه. ما ننسخ ملفات الألعاب ولا نرفعها على هذا الموقع — كل لعبة تُشغَّل من مصدرها.",
+    b1:"لعبة", b2:"تصنيف", b3:"لعبة من صنعنا", b4:"مصدرها أرشيف الإنترنت",
+    search:"ابحث باسم اللعبة…", all:"الكل", countOne:"لعبة", countMany:"لعبة",
+    sortPop:"الأكثر لعبًا", sortAZ:"أبجديًا", sortNew:"الأحدث",
+    originals:"ألعاب من صنعنا", originalsSub:"مكتوبة من الصفر لهذا الموقع، بدون أي ملفات أو رسومات منقولة. تشتغل على الجوال والكمبيوتر.",
+    ownSwf:"شغّل ملف فلاش من جهازك", ownSwfSub:"عندك ملف ‎.swf‎ قديم؟ افتحه هنا. الملف يبقى في جهازك ولا يُرفع لأي مكان. التشغيل بمشغّل Ruffle المفتوح المصدر.",
+    drop:"اضغط لاختيار ملف ‎.swf‎ أو أفلته هنا",
+    dropOver:"أفلت الملف",
+    ruffleLoading:"جاري تحضير المشغّل…",
+    ruffleErr:"ما قدرنا نحمّل مشغّل Ruffle. تأكد من الاتصال بالإنترنت وحاول مرة ثانية.",
+    ruffleNeed:"اختر ملف ‎.swf‎ أول.",
+    about:"عن المصادر والحقوق", aboutBody:"الألعاب في الكتالوج محفوظة لدى أرشيف الإنترنت (مكتبة البرمجيات، مجموعة الفلاش) وهو يستضيفها ويعرضها بمشغّله. هذا الموقع يعرضها بإطار داخل الصفحة ويشير لكل لعبة إلى صفحة مصدرها؛ لا يستضيف أي ملف لعبة ولا يعيد رفع أي ‎.swf‎. الألعاب الأربع الأخيرة مكتوبة من الصفر لهذا الموقع.",
+    limits:"حدود صريحة",
+    lim1:"ألعاب كثيرة قديمة أو ناقصة الملفات؛ بعضها ما يشتغل، وبعضها يشتغل بدون صوت.",
+    lim2:"المشغّل يحتاج إنترنت كل مرة، وصفحة أرشيف الإنترنت قد تكون بطيئة على شبكة ضعيفة.",
+    lim3:"ألعاب كثيرة تحتاج لوحة مفاتيح أو فأرة، فتجربتها على الجوال محدودة.",
+    lim4:"إذا رفع أرشيف الإنترنت لعبة أو حذفها، تتغير النتيجة عندهم، لأن الملف عندهم لا عندنا.",
+    back:"رجوع للكتالوج", playIA:"افتحها في أرشيف الإنترنت", newTab:"افتح في تبويب جديد", full:"تكبير الشاشة",
+    zoomIn:"تكبير", zoomOut:"تصغير", zoomReset:"الحجم الأصلي", zoomLabel:"حجم العرض:", playHint:"اضغط زر التشغيل داخل الإطار إذا ظهر.",
+    source:"المصدر: أرشيف الإنترنت", sourceId:"معرّف الملف", embedNote:"اللعبة تُشغَّل من أرشيف الإنترنت داخل هذا الإطار. إذا ظهرت شاشة سوداء، اضغط زر التشغيل في المشغّل أو افتحها في تبويب جديد.",
+    loadingGame:"جاري تحميل اللعبة…",
+    noResults:"ما فيه لعبة بهذا الاسم. جرّب كلمة ثانية.",
+    random:"لعبة عشوائية",
+    restart:"من جديد", score:"النقاط", best:"الأفضل", moves:"الحركات", time:"الوقت", lives:"المحاولات", start:"ابدأ", over:"انتهت", win:"فزت!", tap:"اضغط للبدء",
+    keysHint:"الأسهم أو W A S D للحركة، وعلى الجوال استخدم الأزرار تحت.",
+    dragHint:"حرّك المضرب بإصبعك أو بالفأرة، أو بالأسهم.",
+    memHint:"اقلِب بطاقتين، إذا تطابقتا تبقى مكشوفة.",
+    reactHint:"اضغط الدوائر الظاهرة قبل ما تختفي.",
+    cats:{action:"أكشن",puzzle:"ألغاز",adventure:"مغامرة",kids:"أطفال",arcade:"أركيد",strategy:"استراتيجية",sports:"رياضة",shooting:"رماية",racing:"سباق"},
+    og:{snake:["الأفعى","كل الحبات ولا تصطدم بنفسك."],breakout:["المضرب","اكسر كل الطوب بالكرة."],memory:["الذاكرة","اقلِب البطاقات وطابق الأزواج."],reaction:["ردّ الفعل","اضغط الدوائر بسرعة."]}
+  },
+  en: {
+    brand:"Flash Games Archive", brandSub:"plays in the page",
+    h1:"The old Flash games still run here",
+    lede:"This catalogue lists Flash games kept by the Internet Archive and runs them in the page through the Archive's own emulation. No game file is copied or re-hosted here: every game plays from its source.",
+    b1:"games", b2:"categories", b3:"original games", b4:"sourced from the Internet Archive",
+    search:"Search a game…", all:"All", countOne:"game", countMany:"games",
+    sortPop:"Most played", sortAZ:"A to Z", sortNew:"Newest",
+    originals:"Games we wrote", originalsSub:"Written from scratch for this site, with no borrowed files or art. Works on phone and desktop.",
+    ownSwf:"Play a Flash file from your device", ownSwfSub:"Have an old .swf file? Open it here. It stays on your device and is never uploaded. Playback uses the open-source Ruffle emulator.",
+    drop:"Pick a .swf file or drop it here",
+    dropOver:"Drop the file",
+    ruffleLoading:"Preparing the player…",
+    ruffleErr:"Could not load the Ruffle player. Check your connection and try again.",
+    ruffleNeed:"Choose a .swf file first.",
+    about:"Sources and rights", aboutBody:"Every game in the catalogue is preserved by the Internet Archive (Software Library, Flash collection), which hosts and runs it. This site embeds that player in a frame and links each game to its source page; it hosts no game file and re-uploads no .swf. The four original games are written from scratch for this site.",
+    limits:"Honest limits",
+    lim1:"Many old games are incomplete; some do not run at all and some run without sound.",
+    lim2:"The player needs an internet connection each time, and the Archive page can be slow on a weak network.",
+    lim3:"Many games want a keyboard or mouse, so on a phone they are limited.",
+    lim4:"If the Archive moves or removes an item, the result changes there, because the file is theirs, not ours.",
+    back:"Back to the catalogue", playIA:"Open on the Internet Archive", newTab:"Open in a new tab", full:"Full screen",
+    zoomIn:"Zoom in", zoomOut:"Zoom out", zoomReset:"Reset size", zoomLabel:"View size:", playHint:"Press the play button inside the frame if it appears.",
+    source:"Source: Internet Archive", sourceId:"file identifier", embedNote:"The game runs from the Internet Archive inside this frame. If you see a black screen, press the play button in the player or open it in a new tab.",
+    loadingGame:"Loading the game…",
+    noResults:"No game matches that name. Try another word.",
+    random:"Random game",
+    restart:"Restart", score:"Score", best:"Best", moves:"Moves", time:"Time", lives:"Lives", start:"Start", over:"Game over", win:"You win!", tap:"Tap to start",
+    keysHint:"Arrow keys or W A S D to move; on a phone use the buttons below.",
+    dragHint:"Move the paddle with your finger or the mouse, or with the arrow keys.",
+    memHint:"Flip two cards; a matching pair stays open.",
+    reactHint:"Tap the circles before they disappear.",
+    cats:{action:"Action",puzzle:"Puzzle",adventure:"Adventure",kids:"Kids",arcade:"Arcade",strategy:"Strategy",sports:"Sports",shooting:"Shooting",racing:"Racing"},
+    og:{snake:["Snake","Eat the dots and do not hit yourself."],breakout:["Paddle","Break every brick with the ball."],memory:["Memory","Flip the cards and match the pairs."],reaction:["Reaction","Tap the circles fast."]}
+  }
+};
+
+/* ---------- state ---------- */
+var state = { lang:"ar", theme:"", q:"", cat:"all", sort:"pop" };
+var view = document.getElementById("view");
+var foot = document.getElementById("foot");
+var cleanup = null;
+
+try {
+  var sl = localStorage.getItem("flash.lang"); if (sl === "ar" || sl === "en") state.lang = sl;
+  var st = localStorage.getItem("flash.theme"); if (st === "dark" || st === "light") state.theme = st;
+} catch(e){}
+if (!state.theme) {
+  state.theme = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+}
+function t(){ return T[state.lang]; }
+function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"})[c]; }); }
+function fmt(n){ return new Intl.NumberFormat(state.lang === "ar" ? "ar-EG" : "en-US").format(n); }
+
+function applyChrome(){
+  document.documentElement.lang = state.lang;
+  document.documentElement.dir = state.lang === "ar" ? "rtl" : "ltr";
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("brandText").firstChild.nodeValue = t().brand;
+  document.getElementById("brandSub").textContent = t().brandSub;
+  document.getElementById("langBtn").textContent = state.lang === "ar" ? "EN" : "عربي";
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  document.getElementById("themeBtn").setAttribute("aria-label", state.theme === "dark" ? "Light theme" : "Dark theme");
+  document.title = state.lang === "ar" ? "أرشيف ألعاب الفلاش — Flash Games Archive" : "Flash Games Archive — أرشيف ألعاب الفلاش";
+}
+
+/* ---------- catalogue ---------- */
+function filtered(){
+  var q = state.q.trim().toLowerCase();
+  var list = GAMES.filter(function(g){
+    if (state.cat !== "all" && g.cat !== state.cat) return false;
+    if (!q) return true;
+    var hay = (g.title + " " + (g.tags || []).join(" ") + " " + g.id + " " + (g.creator || "")).toLowerCase();
+    return hay.indexOf(q) !== -1;
+  });
+  if (state.sort === "az") list.sort(function(a,b){ return a.title.localeCompare(b.title); });
+  else if (state.sort === "new") list.sort(function(a,b){ return (parseInt(b.year,10)||0) - (parseInt(a.year,10)||0); });
+  else list.sort(function(a,b){ return b.dl - a.dl; });
+  return list;
+}
+
+function catCount(c){ return GAMES.filter(function(g){ return g.cat === c; }).length; }
+
+function homeHtml(){
+  var s = t();
+  var list = filtered();
+  var chips = ['<button class="chip" data-cat="all" aria-pressed="' + (state.cat === "all") + '">' + esc(s.all) + " · " + fmt(GAMES.length) + "</button>"];
+  CATS.forEach(function(c){
+    chips.push('<button class="chip" data-cat="' + c + '" aria-pressed="' + (state.cat === c) + '">' + esc(s.cats[c]) + " · " + fmt(catCount(c)) + "</button>");
+  });
+  var cards = list.map(function(g){
+    return '<li><button class="card" data-game="' + esc(g.id) + '" type="button">' +
+      '<span class="thumb"><span class="ph" aria-hidden="true">🎮</span>' +
+      '<img loading="lazy" decoding="async" alt="" onerror="this.style.visibility=&#39;hidden&#39;" src="' + IA + '/services/img/' + encodeURIComponent(g.id) + '"></span>' +
+      '<span class="body"><span class="t">' + esc(g.title) + "</span>" +
+      '<span class="m">' + esc(s.cats[g.cat] || g.cat) + '<i class="dot"></i>' + (g.year ? esc(g.year) : "Internet Archive") + "</span></span></button></li>";
+  }).join("");
+
+  var og = ["snake","breakout","memory","reaction"].map(function(k){
+    return '<button class="ocard" data-og="' + k + '" type="button"><span class="ico" aria-hidden="true">' +
+      ({snake:"🐍",breakout:"🧱",memory:"🃏",reaction:"⚡"})[k] + "</span><b>" + esc(s.og[k][0]) + "</b><span>" + esc(s.og[k][1]) + "</span></button>";
+  }).join("");
+
+  return '' +
+  '<section class="hero"><h1>' + esc(s.h1) + '</h1><p>' + esc(s.lede) + '</p>' +
+    '<div class="badges"><span class="badge"><b>' + fmt(GAMES.length) + '</b> ' + esc(s.b1) + '</span>' +
+    '<span class="badge"><b>' + fmt(CATS.length) + '</b> ' + esc(s.b2) + '</span>' +
+    '<span class="badge"><b>4</b> ' + esc(s.b3) + '</span>' +
+    '<span class="badge">' + esc(s.b4) + '</span></div></section>' +
+
+  '<section class="controls">' +
+    '<div class="searchrow"><div class="search"><span class="mag" aria-hidden="true">🔍</span>' +
+      '<input id="q" type="search" autocomplete="off" placeholder="' + esc(s.search) + '" value="' + esc(state.q) + '" aria-label="' + esc(s.search) + '"></div>' +
+      '<select class="sort" id="sort" aria-label="sort">' +
+        '<option value="pop"' + (state.sort==="pop"?" selected":"") + '>' + esc(s.sortPop) + '</option>' +
+        '<option value="az"' + (state.sort==="az"?" selected":"") + '>' + esc(s.sortAZ) + '</option>' +
+        '<option value="new"' + (state.sort==="new"?" selected":"") + '>' + esc(s.sortNew) + '</option>' +
+      '</select>' +
+      '<button class="btn" id="randomBtn" type="button">🎲 ' + esc(s.random) + '</button></div>' +
+    '<div class="chips" role="group">' + chips.join("") + '</div>' +
+    '<p class="count" id="count">' + fmt(list.length) + " " + esc(list.length === 1 ? s.countOne : s.countMany) + '</p>' +
+  '</section>' +
+
+  (list.length ? '<ul class="grid">' + cards + '</ul>' : '<div class="panel"><p style="margin:0">' + esc(s.noResults) + '</p></div>') +
+
+  '<section class="section"><h2>' + esc(s.originals) + '</h2><p class="sub">' + esc(s.originalsSub) + '</p><div class="ogrid">' + og + '</div></section>' +
+
+  '<section class="section"><div class="panel"><h3>' + esc(s.ownSwf) + '</h3><p>' + esc(s.ownSwfSub) + '</p>' +
+    '<div class="drop" id="drop" tabindex="0" role="button">' + esc(s.drop) + '</div>' +
+    '<input id="swfInput" type="file" accept=".swf,application/x-shockwave-flash" hidden>' +
+    '<div id="ruffleHolder" style="margin-top:12px"></div></div></section>' +
+
+  '<section class="section"><div class="panel"><h3>' + esc(s.about) + '</h3><p>' + esc(s.aboutBody) + '</p>' +
+    '<h3 style="margin-top:14px">' + esc(s.limits) + '</h3><ul><li>' + esc(s.lim1) + '</li><li>' + esc(s.lim2) + '</li><li>' + esc(s.lim3) + '</li><li>' + esc(s.lim4) + '</li></ul></div></section>';
+}
+
+function renderHome(){
+  view.innerHTML = homeHtml();
+  var q = document.getElementById("q");
+  if (q) {
+    q.addEventListener("input", function(){
+      state.q = q.value;
+      var pos = q.selectionStart;
+      renderHome();
+      var el = document.getElementById("q");
+      if (el) { el.value = state.q; el.focus(); try { el.setSelectionRange(pos, pos); } catch(e){} }
+    });
+  }
+  var sort = document.getElementById("sort");
+  if (sort) sort.addEventListener("change", function(){ state.sort = sort.value; renderHome(); var el=document.getElementById("q"); if(el){el.value=state.q;} });
+  document.getElementById("randomBtn").addEventListener("click", function(){
+    var l = filtered(); if (!l.length) return;
+    location.hash = "#/g/" + encodeURIComponent(l[Math.floor(Math.random()*l.length)].id);
+  });
+  var drop = document.getElementById("drop");
+  var input = document.getElementById("swfInput");
+  if (drop && input) {
+    drop.addEventListener("click", function(){ input.click(); });
+    drop.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); input.click(); } });
+    input.addEventListener("change", function(){ if (input.files && input.files[0]) playSwf(input.files[0]); });
+    ["dragenter","dragover"].forEach(function(ev){ drop.addEventListener(ev, function(e){ e.preventDefault(); drop.classList.add("over"); drop.textContent = t().dropOver; }); });
+    ["dragleave","drop"].forEach(function(ev){ drop.addEventListener(ev, function(e){ e.preventDefault(); drop.classList.remove("over"); drop.textContent = t().drop; }); });
+    drop.addEventListener("drop", function(e){
+      var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+      if (f) playSwf(f);
+    });
+  }
+}
+
+function cardHtml(g){
+  var s = t();
+  return '<li><button class="card" data-game="' + esc(g.id) + '" type="button">' +
+    '<span class="thumb"><span class="ph" aria-hidden="true">🎮</span>' +
+    '<img loading="lazy" decoding="async" alt="" onerror="this.style.visibility=&#39;hidden&#39;" src="' + IA + '/services/img/' + encodeURIComponent(g.id) + '"></span>' +
+    '<span class="body"><span class="t">' + esc(g.title) + "</span>" +
+    '<span class="m">' + esc(s.cats[g.cat] || g.cat) + '<i class="dot"></i>' + (g.year ? esc(g.year) : "Internet Archive") + "</span></span></button></li>";
+}
+
+/* ---------- game page ---------- */
+function renderGame(id){
+  var s = t();
+  var g = null;
+  for (var i=0;i<GAMES.length;i++) if (GAMES[i].id === id) { g = GAMES[i]; break; }
+  if (!g) { location.hash = "#/"; return; }
+  var src = IA + "/details/" + encodeURIComponent(g.id);
+  view.innerHTML = '' +
+  '<p class="crumb"><a href="#/">← ' + esc(s.back) + '</a></p>' +
+  '<div class="gamehead"><h1>' + esc(g.title) + '</h1>' +
+    '<a class="btn" href="' + src + '" target="_blank" rel="noopener">' + esc(s.playIA) + '</a>' +
+    '<button class="btn" id="fsBtn" type="button">⛶ ' + esc(s.full) + '</button></div>' +
+  '<div class="zoombar"><span>' + esc(s.zoomLabel) + '</span>' +
+    '<button type="button" id="zOut" aria-label="' + esc(s.zoomOut) + '">−</button>' +
+    '<span id="zVal">1×</span>' +
+    '<button type="button" id="zIn" aria-label="' + esc(s.zoomIn) + '">+</button>' +
+    '<button type="button" id="zReset">' + esc(s.zoomReset) + '</button>' +
+    '<span style="margin-inline-start:auto">' + esc(s.playHint) + '</span></div>' +
+  '<div class="player" id="player"><div class="loading">' + esc(s.loadingGame) + '</div>' +
+    '<iframe id="frame" title="' + esc(g.title) + '" src="' + IA + '/embed/' + encodeURIComponent(g.id) + '?autoplay=1" allow="fullscreen; autoplay; encrypted-media" allowfullscreen loading="eager" referrerpolicy="no-referrer-when-downgrade"></iframe></div>' +
+  '<p class="source">' + esc(s.source) + ' · ' + esc(s.sourceId) + ' <span class="mono">' + esc(g.id) + '</span>' +
+    (g.creator ? ' · ' + esc(g.creator) : '') + ' · <a href="' + src + '" target="_blank" rel="noopener">' + esc(s.newTab) + '</a><br>' + esc(s.embedNote) + '</p>' +
+  '<div class="actions"><a class="btn" href="' + IA + '/details/' + encodeURIComponent(g.id) + '" target="_blank" rel="noopener">' + esc(s.playIA) + '</a>' +
+    '<a class="btn" href="#/">' + esc(s.back) + '</a></div>';
+
+  var frame = document.getElementById("frame");
+  var player = document.getElementById("player");
+  var zoom = 1;
+  function setZoom(v){
+    zoom = Math.min(2.5, Math.max(1, Math.round(v*10)/10));
+    player.style.setProperty("--zoom", String(zoom));
+    var zv = document.getElementById("zVal"); if (zv) zv.textContent = zoom.toFixed(1).replace(/\.0$/, "") + "×";
+  }
+  document.getElementById("zIn").addEventListener("click", function(){ setZoom(zoom + 0.25); });
+  document.getElementById("zOut").addEventListener("click", function(){ setZoom(zoom - 0.25); });
+  document.getElementById("zReset").addEventListener("click", function(){ setZoom(1); });
+  frame.addEventListener("load", function(){ var l = player.querySelector(".loading"); if (l) l.remove(); });
+  document.getElementById("fsBtn").addEventListener("click", function(){
+    if (player.requestFullscreen) player.requestFullscreen();
+    else if (frame.requestFullscreen) frame.requestFullscreen();
+  });
+}
+
+/* ---------- original games ---------- */
+function renderOriginal(kind){
+  var s = t();
+  cleanup = null;
+  var title = s.og[kind] ? s.og[kind][0] : kind;
+  view.innerHTML = '<p class="crumb"><a href="#/">← ' + esc(s.back) + '</a></p>' +
+    '<div class="gamehead"><h1>' + esc(title) + '</h1></div>' +
+    '<div class="stage" id="stage"></div>' +
+    '<p class="source">' + esc(s.originals) + ' — ' + esc(s.originalsSub) + '</p>';
+  var stage = document.getElementById("stage");
+  if (kind === "snake") startSnake(stage);
+  else if (kind === "breakout") startBreakout(stage);
+  else if (kind === "memory") startMemory(stage);
+  else if (kind === "reaction") startReaction(stage);
+  else location.hash = "#/";
+}
+
+/* --- snake --- */
+function startSnake(stage){
+  var s = t(), N = 16, CELL = 22, SIZE = N*CELL;
+  stage.innerHTML = '<div class="hud"><div>' + esc(s.score) + ': <span id="sc">0</span></div><div>' + esc(s.best) + ': <span id="bs">0</span></div></div>' +
+    '<canvas id="cv" width="' + SIZE + '" height="' + SIZE + '"></canvas>' +
+    '<div class="pad"><span></span><button data-d="up" aria-label="up">▲</button><span></span><button data-d="left" aria-label="left">◀</button><button data-d="down" aria-label="down">▼</button><button data-d="right" aria-label="right">▶</button></div>' +
+    '<p class="hint">' + esc(s.keysHint) + '</p>';
+  var cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+  var scEl = document.getElementById("sc"), bsEl = document.getElementById("bs");
+  var best = 0; try { best = parseInt(localStorage.getItem("flash.snake")||"0",10)||0; } catch(e){}
+  bsEl.textContent = best;
+  var snake, dir, next, food, score, alive, started, timer, speed;
+  function reset(){
+    snake = [{x:8,y:8},{x:7,y:8},{x:6,y:8}]; dir = {x:1,y:0}; next = dir;
+    score = 0; alive = true; started = false; speed = 150; scEl.textContent = "0";
+    placeFood();
+    if (timer) clearInterval(timer);
+    timer = setInterval(step, speed);
+    draw();
+  }
+  function placeFood(){
+    do { food = {x: Math.floor(Math.random()*N), y: Math.floor(Math.random()*N)}; }
+    while (snake.some(function(p){ return p.x===food.x && p.y===food.y; }));
+  }
+  function step(){
+    if (!alive || !started) return;
+    dir = next;
+    var head = {x: snake[0].x + dir.x, y: snake[0].y + dir.y};
+    if (head.x<0||head.y<0||head.x>=N||head.y>=N||snake.some(function(p){return p.x===head.x&&p.y===head.y;})) {
+      alive = false; clearInterval(timer);
+      if (score > best) { best = score; bsEl.textContent = best; try{localStorage.setItem("flash.snake", String(best));}catch(e){} }
+      draw(); return;
+    }
+    snake.unshift(head);
+    if (head.x===food.x && head.y===food.y) { score += 10; scEl.textContent = score; placeFood(); if (speed > 70) { speed -= 4; clearInterval(timer); timer = setInterval(step, speed); } }
+    else snake.pop();
+    draw();
+  }
+  function draw(){
+    ctx.fillStyle = "#0b1020"; ctx.fillRect(0,0,SIZE,SIZE);
+    ctx.fillStyle = "#ff5c39";
+    ctx.beginPath(); ctx.arc(food.x*CELL+CELL/2, food.y*CELL+CELL/2, CELL*0.32, 0, 7); ctx.fill();
+    snake.forEach(function(p,i){
+      ctx.fillStyle = i === 0 ? "#7ef0c8" : "#3fd0a4";
+      ctx.fillRect(p.x*CELL+2, p.y*CELL+2, CELL-4, CELL-4);
+    });
+    if (!alive || !started) {
+      ctx.fillStyle = "rgba(0,0,0,.6)"; ctx.fillRect(0,0,SIZE,SIZE);
+      ctx.fillStyle = "#fff"; ctx.font = "bold 20px system-ui,sans-serif"; ctx.textAlign = "center";
+      ctx.fillText(alive ? s.tap : s.over, SIZE/2, SIZE/2 - 6);
+      ctx.font = "14px system-ui,sans-serif";
+      if (!alive) ctx.fillText(s.tap, SIZE/2, SIZE/2 + 20);
+    }
+  }
+  function turn(d){
+    var map = {up:{x:0,y:-1},down:{x:0,y:1},left:{x:-1,y:0},right:{x:1,y:0}};
+    var nd = map[d]; if (!nd) return;
+    if (nd.x === -dir.x && nd.y === -dir.y) return;
+    next = nd; started = true;
+  }
+  function onKey(e){
+    var k = e.key.toLowerCase(), handled = true;
+    if (k === "arrowup" || k === "w") turn("up");
+    else if (k === "arrowdown" || k === "s") turn("down");
+    else if (k === "arrowleft" || k === "a") turn("left");
+    else if (k === "arrowright" || k === "d") turn("right");
+    else handled = false;
+    if (handled) e.preventDefault();
+  }
+  document.addEventListener("keydown", onKey);
+  stage.querySelectorAll("[data-d]").forEach(function(b){ b.addEventListener("click", function(){ turn(b.getAttribute("data-d")); }); });
+  cv.addEventListener("click", function(){ if (!alive) reset(); else started = true; });
+  var sx = 0, sy = 0;
+  cv.addEventListener("touchstart", function(e){ var t0=e.changedTouches[0]; sx=t0.clientX; sy=t0.clientY; }, {passive:true});
+  cv.addEventListener("touchend", function(e){
+    var t0=e.changedTouches[0], dx=t0.clientX-sx, dy=t0.clientY-sy;
+    if (Math.abs(dx)<18 && Math.abs(dy)<18) { if (!alive) reset(); else started = true; return; }
+    if (Math.abs(dx) > Math.abs(dy)) turn(dx>0?"right":"left"); else turn(dy>0?"down":"up");
+  }, {passive:true});
+  reset();
+  cleanup = function(){ clearInterval(timer); document.removeEventListener("keydown", onKey); };
+}
+
+/* --- breakout --- */
+function startBreakout(stage){
+  var s = t(), W = 380, H = 460;
+  stage.innerHTML = '<div class="hud"><div>' + esc(s.score) + ': <span id="sc">0</span></div><div>' + esc(s.lives) + ': <span id="lv">3</span></div></div>' +
+    '<canvas id="cv" width="' + W + '" height="' + H + '"></canvas><p class="hint">' + esc(s.dragHint) + '</p>';
+  var cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+  var scEl = document.getElementById("sc"), lvEl = document.getElementById("lv");
+  var paddle, ball, bricks, score, lives, running, raf, left;
+  function resetBricks(){
+    bricks = [];
+    var cols = 7, rows = 5, pad = 6, bw = (W - pad*(cols+1))/cols, bh = 20;
+    for (var r=0;r<rows;r++) for (var c=0;c<cols;c++)
+      bricks.push({x: pad + c*(bw+pad), y: 46 + r*(bh+pad), w: bw, h: bh, on: true, hue: 200 - r*28});
+  }
+  function reset(){
+    paddle = {w: 88, h: 12, x: (W-88)/2, y: H-30};
+    ball = {x: W/2, y: H-60, r: 7, vx: 3.1, vy: -3.6};
+    score = 0; lives = 3; running = false; left = true;
+    scEl.textContent = "0"; lvEl.textContent = "3";
+    resetBricks(); draw();
+  }
+  function draw(){
+    ctx.fillStyle = "#0b1020"; ctx.fillRect(0,0,W,H);
+    bricks.forEach(function(b){ if (!b.on) return; ctx.fillStyle = "hsl(" + b.hue + " 80% 58%)"; ctx.fillRect(b.x,b.y,b.w,b.h); });
+    ctx.fillStyle = "#e8eefc"; ctx.fillRect(paddle.x, paddle.y, paddle.w, paddle.h);
+    ctx.fillStyle = "#ffd166"; ctx.beginPath(); ctx.arc(ball.x, ball.y, ball.r, 0, 7); ctx.fill();
+    if (!running) {
+      ctx.fillStyle = "rgba(0,0,0,.55)"; ctx.fillRect(0,0,W,H);
+      ctx.fillStyle = "#fff"; ctx.font = "bold 18px system-ui,sans-serif"; ctx.textAlign = "center";
+      ctx.fillText(left ? s.tap : (lives > 0 ? s.tap : s.over), W/2, H/2);
+    }
+  }
+  function loop(){
+    if (!running) return;
+    ball.x += ball.vx; ball.y += ball.vy;
+    if (ball.x < ball.r) { ball.x = ball.r; ball.vx *= -1; }
+    if (ball.x > W-ball.r) { ball.x = W-ball.r; ball.vx *= -1; }
+    if (ball.y < ball.r) { ball.y = ball.r; ball.vy *= -1; }
+    if (ball.y > H - paddle.h - 26 && ball.y < H - 20 && ball.x > paddle.x && ball.x < paddle.x + paddle.w && ball.vy > 0) {
+      ball.vy = -Math.abs(ball.vy);
+      var hit = (ball.x - (paddle.x + paddle.w/2)) / (paddle.w/2);
+      ball.vx = hit * 4.4;
+    }
+    for (var i=0;i<bricks.length;i++){
+      var b = bricks[i];
+      if (!b.on) continue;
+      if (ball.x + ball.r > b.x && ball.x - ball.r < b.x + b.w && ball.y + ball.r > b.y && ball.y - ball.r < b.y + b.h) {
+        b.on = false; score += 10; scEl.textContent = score;
+        ball.vy *= -1;
+        break;
+      }
+    }
+    if (!bricks.some(function(b){ return b.on; })) {
+      running = false;
+      ctx.fillStyle = "rgba(0,0,0,.6)"; ctx.fillRect(0,0,W,H);
+      ctx.fillStyle = "#7ef0c8"; ctx.font = "bold 20px system-ui,sans-serif"; ctx.textAlign = "center";
+      ctx.fillText(s.win, W/2, H/2); ctx.font = "14px system-ui,sans-serif"; ctx.fillStyle = "#fff"; ctx.fillText(s.tap, W/2, H/2+22);
+      draw(); return;
+    }
+    if (ball.y > H + 20) {
+      lives -= 1; lvEl.textContent = lives;
+      if (lives <= 0) { running = false; draw(); return; }
+      ball.x = W/2; ball.y = H-60; ball.vx = 3.1; ball.vy = -3.6; paddle.x = (W-paddle.w)/2; running = false; left = false;
+    }
+    draw();
+    raf = requestAnimationFrame(loop);
+  }
+  function start(){
+    if (!bricks.some(function(b){ return b.on; }) || lives <= 0) { reset(); }
+    running = true; left = false;
+    if (raf) cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(loop);
+  }
+  function moveTo(clientX){
+    var r = cv.getBoundingClientRect();
+    var x = (clientX - r.left) * (W / r.width);
+    paddle.x = Math.max(0, Math.min(W - paddle.w, x - paddle.w/2));
+    draw();
+  }
+  cv.addEventListener("mousemove", function(e){ moveTo(e.clientX); });
+  cv.addEventListener("touchmove", function(e){ if (e.touches[0]) { moveTo(e.touches[0].clientX); e.preventDefault(); } }, {passive:false});
+  cv.addEventListener("touchstart", function(e){ if (e.touches[0]) moveTo(e.touches[0].clientX); }, {passive:true});
+  cv.addEventListener("click", function(){ if (!running) start(); });
+  function onKey(e){
+    if (e.key === "ArrowLeft") { paddle.x = Math.max(0, paddle.x - 24); draw(); e.preventDefault(); }
+    else if (e.key === "ArrowRight") { paddle.x = Math.min(W - paddle.w, paddle.x + 24); draw(); e.preventDefault(); }
+    else if (e.key === " ") { if (!running) start(); e.preventDefault(); }
+  }
+  document.addEventListener("keydown", onKey);
+  reset();
+  cleanup = function(){ if (raf) cancelAnimationFrame(raf); document.removeEventListener("keydown", onKey); };
+}
+
+/* --- memory --- */
+function startMemory(stage){
+  var s = t();
+  var syms = ["★","●","▲","■","◆","✚","☾","✦"];
+  var deck = syms.concat(syms).map(function(v){ return {v:v, up:false, done:false}; });
+  for (var i=deck.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var tmp=deck[i]; deck[i]=deck[j]; deck[j]=tmp; }
+  stage.innerHTML = '<div class="hud"><div>' + esc(s.moves) + ': <span id="mv">0</span></div><div id="msg"></div></div>' +
+    '<div class="memgrid" id="mg"></div><p class="hint">' + esc(s.memHint) + '</p>';
+  var mg = document.getElementById("mg"), mvEl = document.getElementById("mv"), msg = document.getElementById("msg");
+  var open = [], moves = 0, locked = false, matched = 0;
+  deck.forEach(function(card, idx){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "memcard"; b.setAttribute("aria-label", "card " + (idx+1));
+    b.textContent = "";
+    b.addEventListener("click", function(){
+      if (locked || card.up || card.done) return;
+      card.up = true; b.classList.add("up"); b.textContent = card.v;
+      open.push({card:card, el:b});
+      if (open.length === 2) {
+        moves += 1; mvEl.textContent = moves; locked = true;
+        var a = open[0], c = open[1];
+        if (a.card.v === c.card.v) {
+          a.card.done = c.card.done = true;
+          a.el.classList.add("done"); c.el.classList.add("done");
+          matched += 1; open = []; locked = false;
+          if (matched === syms.length) msg.textContent = s.win;
+        } else {
+          setTimeout(function(){
+            [a,c].forEach(function(o){ o.card.up = false; o.el.classList.remove("up"); o.el.textContent = ""; });
+            open = []; locked = false;
+          }, 650);
+        }
+      }
+    });
+    mg.appendChild(b);
+  });
+  cleanup = function(){};
+}
+
+/* --- reaction --- */
+function startReaction(stage){
+  var s = t(), W = 360, H = 360;
+  stage.innerHTML = '<div class="hud"><div>' + esc(s.score) + ': <span id="sc">0</span></div><div>' + esc(s.time) + ': <span id="tm">20</span></div></div>' +
+    '<canvas id="cv" width="' + W + '" height="' + H + '"></canvas><p class="hint">' + esc(s.reactHint) + '</p>';
+  var cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+  var scEl = document.getElementById("sc"), tmEl = document.getElementById("tm");
+  var score = 0, timeLeft = 20, target = null, playing = false, timer = null, spawn = null;
+  function pick(){
+    var r = 26 + Math.random()*10;
+    target = {x: r + Math.random()*(W-2*r), y: r + Math.random()*(H-2*r), r: r, born: Date.now(), life: 1400 - Math.min(600, score*22)};
+  }
+  function draw(){
+    ctx.fillStyle = "#0b1020"; ctx.fillRect(0,0,W,H);
+    if (target && playing) {
+      var age = Date.now() - target.born;
+      var k = Math.max(0, 1 - age/target.life);
+      ctx.globalAlpha = 0.35 + 0.65*k;
+      ctx.fillStyle = "#ff5c39";
+      ctx.beginPath(); ctx.arc(target.x, target.y, target.r, 0, 7); ctx.fill();
+      ctx.globalAlpha = 1;
+    }
+    if (!playing) {
+      ctx.fillStyle = "rgba(0,0,0,.55)"; ctx.fillRect(0,0,W,H);
+      ctx.fillStyle = "#fff"; ctx.font = "bold 18px system-ui,sans-serif"; ctx.textAlign = "center";
+      ctx.fillText(timeLeft > 0 ? s.tap : s.over + " · " + score, W/2, H/2);
+    }
+  }
+  function tick(){
+    timeLeft -= 1; tmEl.textContent = timeLeft;
+    if (timeLeft <= 0) stop();
+  }
+  function start(){
+    score = 0; timeLeft = 20; playing = true; scEl.textContent = "0"; tmEl.textContent = "20";
+    pick(); draw();
+    timer = setInterval(tick, 1000);
+    spawn = setInterval(function(){ if (playing) { pick(); draw(); } }, 900);
+  }
+  function stop(){
+    playing = false; target = null;
+    clearInterval(timer); clearInterval(spawn); draw();
+  }
+  function hit(clientX, clientY){
+    if (!playing || !target) return;
+    var r = cv.getBoundingClientRect();
+    var x = (clientX - r.left) * (W/r.width), y = (clientY - r.top) * (H/r.height);
+    var d = Math.hypot(x - target.x, y - target.y);
+    if (d <= target.r) { score += 1; scEl.textContent = score; pick(); draw(); }
+  }
+  cv.addEventListener("click", function(e){ if (!playing) start(); else hit(e.clientX, e.clientY); });
+  cv.addEventListener("touchstart", function(e){ if (!playing) { start(); } else if (e.touches[0]) { hit(e.touches[0].clientX, e.touches[0].clientY); } }, {passive:true});
+  draw();
+  cleanup = function(){ clearInterval(timer); clearInterval(spawn); };
+}
+
+/* ---------- own SWF via Ruffle ---------- */
+var rufflePromise = null;
+function loadRuffle(){
+  if (window.RufflePlayer) return Promise.resolve();
+  if (rufflePromise) return rufflePromise;
+  rufflePromise = new Promise(function(resolve, reject){
+    var sc = document.createElement("script");
+    sc.src = "https://unpkg.com/@ruffle-rs/ruffle@0.8.0";
+    sc.onload = function(){ resolve(); };
+    sc.onerror = function(){ rufflePromise = null; reject(new Error("ruffle load failed")); };
+    document.head.appendChild(sc);
+  });
+  return rufflePromise;
+}
+function playSwf(file){
+  var s = t(), holder = document.getElementById("ruffleHolder");
+  if (!holder) return;
+  if (!/\.swf$/i.test(file.name)) holder.textContent = s.ruffleNeed;
+  holder.textContent = s.ruffleLoading;
+  loadRuffle().then(function(){
+    holder.textContent = "";
+    var player = window.RufflePlayer.newest();
+    var rp = player.createPlayer();
+    rp.style.width = "100%";
+    rp.style.height = "420px";
+    rp.style.display = "block";
+    rp.style.borderRadius = "10px";
+    rp.style.background = "#0b1020";
+    holder.appendChild(rp);
+    var url = URL.createObjectURL(file);
+    rp.load({ url: url, autoplay: "on", unmuteOverlay: "hidden", letterbox: "on", scale: "showAll" });
+  }).catch(function(){ holder.textContent = t().ruffleErr; });
+}
+
+/* ---------- routing ---------- */
+function route(){
+  if (cleanup) { try { cleanup(); } catch(e){} cleanup = null; }
+  var h = (location.hash || "#/").replace(/^#/, "");
+  if (h.indexOf("/g/") === 0) renderGame(decodeURIComponent(h.slice(3)));
+  else if (h.indexOf("/o/") === 0) renderOriginal(h.slice(3));
+  else { renderHome(); }
+  window.scrollTo(0,0);
+  view.focus({preventScroll:true});
+}
+
+document.addEventListener("click", function(e){
+  var card = e.target.closest ? e.target.closest("[data-game]") : null;
+  if (card) { location.hash = "#/g/" + encodeURIComponent(card.getAttribute("data-game")); return; }
+  var og = e.target.closest ? e.target.closest("[data-og]") : null;
+  if (og) { location.hash = "#/o/" + og.getAttribute("data-og"); return; }
+  var chip = e.target.closest ? e.target.closest("[data-cat]") : null;
+  if (chip) {
+    state.cat = chip.getAttribute("data-cat");
+    renderHome();
+    return;
+  }
+});
+
+document.getElementById("langBtn").addEventListener("click", function(){
+  state.lang = state.lang === "ar" ? "en" : "ar";
+  try { localStorage.setItem("flash.lang", state.lang); } catch(e){}
+  applyChrome();
+  var h = (location.hash || "#/").replace(/^#/, "");
+  if (h.indexOf("/g/") === 0) renderGame(decodeURIComponent(h.slice(3)));
+  else if (h.indexOf("/o/") === 0) renderOriginal(h.slice(3));
+  else renderHome();
+});
+document.getElementById("themeBtn").addEventListener("click", function(){
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  try { localStorage.setItem("flash.theme", state.theme); } catch(e){}
+  applyChrome();
+});
+
+foot.innerHTML = '<p>' + 'أرشيف ألعاب الفلاش · Flash Games Archive' + '</p>' +
+  '<p>الألعاب من <a href="https://archive.org/details/softwarelibrary_flash" target="_blank" rel="noopener">Internet Archive Software Library — Flash</a>. التشغيل بمشغّل <a href="https://ruffle.rs" target="_blank" rel="noopener">Ruffle</a> المفتوح المصدر.</p>' +
+  '<p class="mono">build 2026-12-12 · ' + GAMES.length + ' catalogue entries + 4 originals</p>';
+
+window.addEventListener("hashchange", route);
+applyChrome();
+route();
+})();
+</script>
+</body>
+</html>
