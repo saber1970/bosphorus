@@ -1,0 +1,60 @@
+:root { --ink:#1f2a2e; --ink2:#5b6a70; --page:#fbfaf7; --card:#fff; --line:#e3e0d8; --teal:#1f7a6d; --red:#c0392b; --amber:#b9770e; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin:0; background:var(--page); color:var(--ink); font-family: "Noto Naskh Arabic","Noto Sans Arabic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; font-size:17px; line-height:1.7; }
+#app { max-width: 720px; margin: 0 auto; padding: calc(16px + env(safe-area-inset-top)) 16px calc(32px + env(safe-area-inset-bottom)); }
+header.top { padding: 8px 0 16px; border-bottom: 1px solid var(--line); margin-bottom: 16px; }
+header.top h1 { margin: 0; font-size: 26px; }
+header.top p { margin: 4px 0 0; color: var(--ink2); font-size: 15px; }
+h2 { font-size: 20px; margin: 20px 0 8px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin: 10px 0; }
+.card h3 { margin: 0 0 2px; font-size: 18px; }
+.muted { color: var(--ink2); font-size: 15px; }
+.row { display:flex; gap:8px; flex-wrap:wrap; margin: 10px 0; }
+button { font: inherit; cursor: pointer; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 10px 16px; min-height: 46px; }
+button.primary { background: var(--teal); border-color: var(--teal); color:#fff; }
+button.sel { border-color: var(--teal); box-shadow: inset 0 0 0 1px var(--teal); color: var(--teal); }
+button.ghost { background: transparent; }
+button:disabled { opacity: .45; cursor: default; }
+.meta { display:flex; justify-content: space-between; flex-wrap:wrap; gap:10px; color: var(--ink2); font-size: 15px; }
+.low { color: var(--red); font-weight: 700; }
+.bar { height:5px; background: var(--line); border-radius:3px; margin: 8px 0 14px; overflow:hidden; }
+.fill { height:100%; background: var(--teal); transition: width .2s; }
+.passage { direction:ltr; text-align:left; background:#f3f1ea; border-radius:8px; padding:12px 14px; margin: 8px 0 12px; font-family: Georgia, "Noto Serif", serif; font-size:16px; line-height:1.6; }
+.plabel { direction: rtl; text-align: right; font-size: 14px; color: var(--ink2); margin-top: 8px; }
+.q { direction:ltr; text-align:left; font-weight:600; margin: 8px 0 12px; font-size: 18px; }
+.opts { display:grid; gap:8px; }
+.opt { direction:ltr; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+.opt.right { border-color: var(--teal); box-shadow: inset 0 0 0 1px var(--teal); background:#eef7f5; }
+.opt.wrong { border-color: var(--red); box-shadow: inset 0 0 0 1px var(--red); background:#fbefed; }
+.tag { font-size: 14px; font-weight:700; direction: rtl; }
+.tag.ok { color: var(--teal); } .tag.bad { color: var(--red); }
+.expl { border-inline-start: 3px solid var(--teal); padding: 6px 12px; margin: 12px 0; background: #f3f8f6; }
+.warn { border: 1px solid var(--amber); background: #fff7e6; border-radius: 8px; padding: 8px 12px; margin: 10px 0; }
+.big { font-size: 32px; font-weight: 700; margin: 4px 0; }
+.en { direction:ltr; unicode-bidi: isolate; display:inline-block; }
+footer { color: var(--ink2); font-size: 14px; margin-top: 28px; border-top: 1px solid var(--line); padding-top: 12px; }
+/* أوراق الاختبارات */
+.psec { border-top: 1px solid var(--line); padding-top: 14px; margin-top: 16px; }
+.psec h3 { margin: 0 0 6px; font-size: 17px; }
+.script { background:#f3f8f6; border-inline-start: 3px solid var(--teal); padding: 8px 12px; margin: 8px 0; }
+.script pre { direction:ltr; text-align:left; white-space: pre-wrap; font-family: inherit; font-size: 15px; margin: 6px 0 0; }
+.pitems { list-style: none; padding-inline-start: 0; margin: 8px 0; }
+.pitems li { margin: 10px 0; }
+.pq { font-size: 16px; }
+.pm { color: var(--ink2); font-size: 13px; }
+.popts { display:grid; gap:2px; margin-top: 4px; }
+.popts span { direction:ltr; text-align:left; font-size: 15px; color: var(--ink2); }
+.pans { margin-top: 6px; color: var(--teal); font-size: 15px; }
+.ptask { margin: 8px 0; }
+.pguide { margin: 6px 0; padding-inline-start: 20px; font-size: 15px; color: var(--ink2); }
+.pbands { width:100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+.pbands td { border: 1px solid var(--line); padding: 6px 8px; vertical-align: top; }
+.pb { font-weight: 600; white-space: nowrap; }
+.pmk { white-space: nowrap; color: var(--ink2); }
+
+.paudio { margin: 10px 0; padding: 10px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+.palabel { font-size: 14px; color: var(--ink2); margin-bottom: 6px; }
+.paudio audio { width: 100%; }
+.player-bar { display: none; position: sticky; top: 0; z-index: 5; max-width: 720px; margin: 0 auto; padding: 10px 16px; background: var(--card); border-bottom: 1px solid var(--line); }
+.player-bar audio { width: 100%; }
+.player-bar .palabel { font-size: 14px; color: var(--ink2); margin-bottom: 4px; }
