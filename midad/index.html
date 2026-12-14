@@ -1,0 +1,1187 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مِداد — تحرير وتدقيق ودعم بحثي</title>
+<meta name="description" content="خدمات أكاديمية وتحريرية: تدقيق لغوي، تنسيق مراجع APA وMLA، دروس دعم تعلّمك كتابة بحثك بنفسك، مساعدة بحثية، ونماذج تعليمية. عربي وإنجليزي.">
+<meta name="theme-color" content="#12181c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%2312181c'/%3E%3Cpath d='M24 11c4 6 7 10 7 14a7 7 0 0 1-14 0c0-4 3-8 7-14z' fill='%23c79a4b'/%3E%3Ccircle cx='24' cy='25' r='2.2' fill='%2312181c'/%3E%3C/svg%3E">
+<script>
+/* set the remembered language before first paint */
+(function(){try{var l=localStorage.getItem('midad-lang');var q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='ar')l=q;if(l==='en'){var h=document.documentElement;h.setAttribute('lang','en');h.setAttribute('dir','ltr');}}catch(e){}})();
+</script>
+<style>
+
+:root{
+  --paper:#f7f2e7;
+  --paper-2:#fffdf7;
+  --ink:#12181c;
+  --ink-2:#2b363c;
+  --ink-3:#5d6a70;
+  --brass:#a9762a;
+  --brass-soft:#c79a4b;
+  --teal:#124f47;
+  --line:rgba(18,24,28,.14);
+  --line-soft:rgba(18,24,28,.07);
+  --radius:18px;
+  --max:1080px;
+  --font-body:"Noto Naskh Arabic","Segoe UI",Tahoma,system-ui,-apple-system,sans-serif;
+  --font-display:"Amiri","Noto Naskh Arabic","Segoe UI",Georgia,serif;
+  --shadow:0 18px 40px -28px rgba(18,24,28,.5);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--font-body);font-size:17px;line-height:1.85;
+  background-image:
+    radial-gradient(circle at 88% -8%,rgba(169,118,42,.10),transparent 42%),
+    radial-gradient(circle at 4% 12%,rgba(18,79,71,.07),transparent 38%),
+    repeating-linear-gradient(0deg,transparent 0 27px,rgba(18,24,28,.018) 27px 28px);
+}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--font-display);line-height:1.32;margin:0;font-weight:700;letter-spacing:0}
+p{margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.skip{position:absolute;inset-inline-start:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 10px 10px}
+.skip:focus{inset-inline-start:16px}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:4px}
+
+/* progress */
+.progress{position:fixed;inset-inline:0;top:0;height:3px;background:transparent;z-index:60}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brass),var(--teal))}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(247,242,231,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-soft)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:70px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex-shrink:0}
+.brand .mark{width:38px;height:38px;border-radius:11px;background:var(--ink);display:grid;place-items:center;flex-shrink:0}
+.brand .mark svg{width:22px;height:22px}
+.brand b{font-family:var(--font-display);font-size:24px;letter-spacing:.5px;display:block;line-height:1.1}
+.brand span{display:block;font-size:11.5px;color:var(--ink-3);letter-spacing:.6px;margin-top:2px}
+.nav{margin-inline-start:auto;display:flex;align-items:center;gap:4px}
+.nav a{text-decoration:none;font-size:15px;padding:9px 12px;border-radius:10px;color:var(--ink-2);white-space:nowrap}
+.nav a:hover{background:rgba(18,24,28,.06);color:var(--ink)}
+.nav a.on{color:var(--brass);font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:13px 22px;border-radius:12px;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--ink);color:#fdfaf2;box-shadow:0 10px 22px -14px rgba(18,24,28,.9)}
+.btn-primary:hover{background:#000}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:rgba(255,253,247,.6)}
+.btn-ghost:hover{background:#fff}
+.btn-sm{padding:10px 16px;font-size:14.5px;border-radius:10px}
+.burger{display:none;margin-inline-start:auto;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;inset-inline:0;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+@media(max-width:900px){
+  .nav{position:fixed;inset:70px 0 auto 0;background:var(--paper-2);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 22px 18px;display:none;gap:2px;box-shadow:var(--shadow)}
+  .nav.open{display:flex}
+  .nav a{padding:13px 10px;font-size:16px;border-bottom:1px solid var(--line-soft)}
+  .nav .btn{margin-top:12px}
+  .burger{display:inline-flex}
+  .top .cta-desk{display:none}
+}
+
+/* hero */
+.hero{padding:64px 0 30px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset-inline-start:-140px;top:-60px;width:520px;height:520px;opacity:.05;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%2312181c' stroke-width='1.6'%3E%3Cpath d='M60 4l14 28 30 4-22 21 5 30-27-14-27 14 5-30L16 36l30-4z'/%3E%3Ccircle cx='60' cy='60' r='12'/%3E%3C/g%3E%3C/svg%3E");
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:46px;align-items:center;position:relative}
+.kicker{display:inline-flex;align-items:center;gap:9px;font-size:13px;letter-spacing:.8px;color:var(--brass);font-weight:700;margin-bottom:18px}
+.kicker::before{content:"";width:26px;height:1px;background:var(--brass)}
+.hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.28;letter-spacing:-.2px}
+.hero h1 em{font-style:normal;color:var(--brass);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;inset-inline:0;bottom:2px;height:8px;background:rgba(199,154,75,.24);z-index:-1;border-radius:4px}
+.lead{margin-top:20px;font-size:18px;color:var(--ink-2);max-width:33em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:26px;font-size:13.5px;color:var(--ink-3);padding:0;list-style:none}
+.facts li{display:flex;align-items:center;gap:7px}
+.facts svg{width:15px;height:15px;color:var(--teal);flex-shrink:0}
+/* sample card */
+.sample-card{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px 22px;box-shadow:var(--shadow);position:relative;transform:rotate(-.6deg)}
+.sample-card::before{content:"";position:absolute;inset-inline-start:26px;top:0;bottom:0;width:1px;background:rgba(169,118,42,.28)}
+.sample-card .tag{position:absolute;top:-13px;inset-inline-end:22px;background:var(--brass);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.6px;padding:5px 12px;border-radius:999px}
+.sample-card h3{font-size:15px;color:var(--ink-3);font-weight:700;font-family:var(--font-body);letter-spacing:.4px;margin-bottom:12px}
+.line{display:block;font-size:15.5px;line-height:1.95;margin-bottom:12px;padding-inline-start:14px;border-inline-start:2px solid var(--line)}
+.line.before{color:#8b8074}
+.line.before s{text-decoration-color:rgba(169,118,42,.6);text-decoration-thickness:2px}
+.line.after{color:var(--ink);border-inline-start-color:var(--teal);background:linear-gradient(90deg,rgba(18,79,71,.05),transparent)}
+.note{margin-top:6px;padding-inline-start:14px;font-size:13px;color:var(--brass);display:flex;gap:7px;align-items:flex-start}
+.note svg{width:14px;height:14px;flex-shrink:0;margin-top:5px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:34px}.hero{padding:40px 0 20px}.sample-card{transform:none}}
+
+/* strip */
+.strip{border-block:1px solid var(--line);background:rgba(255,253,247,.55);padding:14px 0;overflow:hidden}
+.strip .wrap{display:flex;gap:0;flex-wrap:wrap;justify-content:center;font-size:13.5px;color:var(--ink-2)}
+.strip span{padding:2px 16px;border-inline-start:1px solid var(--line-soft);white-space:nowrap}
+.strip span:first-child{border:0}
+@media(max-width:700px){.strip .wrap{justify-content:flex-start;font-size:12.5px}.strip span{padding:2px 10px}}
+
+/* sections */
+section{padding:74px 0}
+.sec-head{max-width:44em;margin-bottom:38px}
+.sec-head .kicker{margin-bottom:12px}
+.sec-head h2{font-size:clamp(24px,3.2vw,36px)}
+.sec-head p{margin-top:14px;color:var(--ink-3);font-size:16.5px}
+.rule{height:1px;background:var(--line);margin:0}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.svc{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 24px;position:relative;transition:transform .2s ease,box-shadow .2s ease,border-color .2s}
+.svc:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(169,118,42,.45)}
+.svc .num{font-family:var(--font-display);font-size:15px;color:var(--brass);letter-spacing:1px;display:block;margin-bottom:10px}
+.svc h3{font-size:22px;margin-bottom:10px}
+.svc p{color:var(--ink-2);font-size:15.8px}
+.svc ul{list-style:none;padding:0;margin:16px 0 0;border-top:1px dashed var(--line);padding-top:14px;display:grid;gap:7px}
+.svc ul li{font-size:14.6px;color:var(--ink-2);display:flex;gap:8px;align-items:flex-start;line-height:1.6}
+.svc ul li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--brass-soft);margin-top:8px;flex-shrink:0}
+.svc .fit{margin-top:14px;font-size:13.5px;color:var(--teal);background:rgba(18,79,71,.06);border-radius:10px;padding:9px 12px}
+.svc .fit b{font-weight:700}
+@media(max-width:820px){.services{grid-template-columns:1fr}}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--paper-2)}
+.step{padding:26px 22px;border-inline-start:1px solid var(--line)}
+.step:first-child{border:0}
+.step .n{width:34px;height:34px;border-radius:50%;border:1px solid rgba(169,118,42,.5);color:var(--brass);display:grid;place-items:center;font-family:var(--font-display);font-size:15px;margin-bottom:14px}
+.step h3{font-size:17.5px;margin-bottom:8px}
+.step p{font-size:14.6px;color:var(--ink-2);line-height:1.75}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.step:nth-child(3){border-inline-start:0}.step:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}.step{border-inline-start:0;border-top:1px solid var(--line)}.step:first-child{border-top:0}}
+
+/* ethics (dark) */
+.dark{background:var(--ink);color:#eae4d6;position:relative;overflow:hidden}
+.dark::after{content:"";position:absolute;inset-inline-end:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(199,154,75,.16),transparent 65%)}
+.dark .kicker{color:var(--brass-soft)}
+.dark .kicker::before{background:var(--brass-soft)}
+.dark .sec-head p{color:rgba(234,228,214,.72)}
+.dark h2{color:#fdfaf2}
+.eth{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;position:relative;z-index:1}
+.eth div{display:flex;gap:13px;align-items:flex-start;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:18px 18px}
+.eth svg{width:20px;height:20px;color:var(--brass-soft);flex-shrink:0;margin-top:4px}
+.eth p{font-size:15.4px;line-height:1.7;color:rgba(234,228,214,.9)}
+.eth p b{color:#fff;display:block;margin-bottom:2px;font-size:16px}
+@media(max-width:760px){.eth{grid-template-columns:1fr}}
+
+/* samples */
+.samples{display:grid;gap:16px}
+.smp{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.smp h3{font-size:16.5px;color:var(--brass);margin-bottom:14px;font-family:var(--font-body);font-weight:700;letter-spacing:.3px}
+.smp .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.smp .box{border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.85;direction:ltr;text-align:left}
+.smp .box.ar{direction:rtl;text-align:right}
+.smp .box.b{background:rgba(18,24,28,.045);color:#7c7268}
+.smp .box.a{background:rgba(18,79,71,.07);color:var(--ink);border:1px solid rgba(18,79,71,.18)}
+.smp .box span{display:block;font-size:11.5px;letter-spacing:.7px;font-weight:700;margin-bottom:6px;font-family:var(--font-body)}
+.smp .box.b span{color:#9a8f82}
+.smp .box.a span{color:var(--teal)}
+.smp .why{margin-top:12px;font-size:13.6px;color:var(--ink-3);display:flex;gap:7px;align-items:flex-start}
+.smp .why svg{width:14px;height:14px;color:var(--brass);flex-shrink:0;margin-top:5px}
+@media(max-width:700px){.smp .row{grid-template-columns:1fr}}
+
+/* pricing */
+.price-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:start}
+.factors{list-style:none;padding:0;margin:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.factors li{display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-bottom:1px solid var(--line)}
+.factors b{font-size:16.4px;min-width:9.5em;display:block}
+.factors span{font-size:14.8px;color:var(--ink-2)}
+.quote{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.quote h3{font-size:19px;margin-bottom:10px}
+.quote p{font-size:15px;color:var(--ink-2)}
+.quote .big{font-family:var(--font-display);font-size:15px;color:var(--teal);background:rgba(18,79,71,.07);border-radius:12px;padding:14px 16px;margin-top:16px;line-height:1.7}
+@media(max-width:820px){.price-grid{grid-template-columns:1fr;gap:24px}.factors b{min-width:7.5em}}
+
+/* channels */
+.chan{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ch{background:var(--paper-2);border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px;transition:border-color .2s}
+.ch:hover{border-color:rgba(169,118,42,.45)}
+.ch h3{font-size:17px;margin-bottom:7px;display:flex;align-items:center;gap:8px}
+.ch h3 i{font-style:normal;font-size:11px;color:var(--ink-3);border:1px solid var(--line);border-radius:999px;padding:2px 8px;font-family:var(--font-body)}
+.ch p{font-size:14.4px;color:var(--ink-2);line-height:1.72}
+@media(max-width:900px){.chan{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.chan{grid-template-columns:1fr}}
+
+/* faq */
+.faq{border-top:1px solid var(--line);max-width:52em}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;padding:17px 0;font-size:17px;font-weight:700;display:flex;gap:14px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-inline-start:auto;color:var(--brass);font-size:22px;font-weight:400;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{padding:0 0 18px;font-size:15.6px;color:var(--ink-2);max-width:44em}
+
+/* contact */
+.contact-wrap{background:var(--ink);color:#f1ece0;border-radius:26px;padding:52px 46px;position:relative;overflow:hidden}
+.contact-wrap::before{content:"";position:absolute;inset-inline-start:-80px;top:-80px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(169,118,42,.28),transparent 62%)}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;position:relative;z-index:1}
+.contact-wrap h2{font-size:clamp(24px,3vw,34px);color:#fdfaf2}
+.contact-wrap p{color:rgba(241,236,224,.78);margin-top:14px;font-size:16px}
+.mail{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--brass);color:#12181c;text-decoration:none;font-weight:700;font-size:16px;padding:15px 24px;border-radius:13px;direction:ltr;word-break:break-all}
+.mail:hover{background:var(--brass-soft)}
+.mail svg{width:18px;height:18px;flex-shrink:0}
+.copy{margin-top:12px;background:none;border:0;color:rgba(241,236,224,.6);font-family:var(--font-body);font-size:13px;cursor:pointer;padding:0;display:inline-flex;gap:6px;align-items:center}
+.copy:hover{color:#fff}
+.checklist{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:22px}
+.checklist h3{font-size:16px;color:#fff;margin-bottom:12px}
+.checklist ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.checklist li{display:flex;gap:10px;font-size:14.6px;color:rgba(241,236,224,.86);line-height:1.65}
+.checklist li svg{width:16px;height:16px;color:var(--brass-soft);flex-shrink:0;margin-top:4px}
+@media(max-width:820px){.contact-wrap{padding:36px 24px;border-radius:20px}.contact-grid{grid-template-columns:1fr;gap:26px}}
+
+/* footer */
+footer{padding:44px 0 34px;color:var(--ink-3);font-size:13.6px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+footer b{font-family:var(--font-display);color:var(--ink);font-size:16px}
+footer a{text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+footer a:hover{color:var(--brass);border-color:var(--brass)}
+
+/* reveal */
+.rv{opacity:1;transform:none}
+body.anim .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+body.anim .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){body.anim .rv{opacity:1;transform:none}}
+
+
+
+/* ---------- bilingual additions ---------- */
+[data-lang]{display:none}
+html[lang="ar"] [data-lang="ar"]{display:block}
+html[lang="en"] [data-lang="en"]{display:block}
+html[lang="en"]{
+  --font-body:"Inter","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --font-display:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+}
+html[lang="en"] body{line-height:1.72;font-size:16.5px}
+html[lang="en"] .hero h1{letter-spacing:-.6px;line-height:1.16}
+html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] h3{letter-spacing:-.2px}
+html[lang="en"] .svc h3,html[lang="en"] .step h3,html[lang="en"] .ch h3{font-size:19px}
+html[lang="en"] .faq summary{font-size:16.5px}
+html[lang="en"] .brand b{letter-spacing:.2px}
+/* language toggle */
+.lang{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,247,.75);padding:3px;flex-shrink:0;gap:2px}
+.lang button{appearance:none;-webkit-appearance:none;border:0;background:none;font:inherit;font-size:13px;line-height:1;padding:7px 11px;border-radius:999px;color:var(--ink-3);cursor:pointer;font-weight:600;white-space:nowrap}
+.lang button:hover{color:var(--ink)}
+.lang button.on{background:var(--ink);color:#fdfaf2}
+.lang button[lang="ar"]{font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;font-size:14px;padding:6px 11px}
+@media(max-width:900px){.lang{margin-inline-start:auto;order:2}.burger{order:3;margin-inline-start:8px}.top .wrap{gap:10px}}
+@media(max-width:420px){.lang button{padding:7px 9px;font-size:12.5px}.lang button[lang="ar"]{font-size:13px;padding:6px 9px}.brand span span{display:none}}
+
+
+.smp .box{overflow-wrap:anywhere}
+.lang button{font-family:inherit}
+
+/* --- refinements after visual check --- */
+.smp .box{overflow-wrap:break-word}
+.smp .doi{font-size:13.5px;white-space:nowrap;display:inline-block}
+.mail{white-space:nowrap;word-break:normal}
+@media(max-width:430px){.mail{font-size:13.5px;padding:13px 15px;gap:8px}.mail svg{width:16px;height:16px}}
+.svc ul.cols2{grid-template-columns:repeat(2,1fr);display:grid}
+@media(max-width:600px){.svc ul.cols2{grid-template-columns:1fr}}
+html[lang="en"] .hero h1{text-wrap:balance}
+html[lang="en"] .hero h1 em{white-space:normal}
+
+/* header: room for the language toggle */
+.top .wrap{max-width:1180px;gap:14px}
+.nav a{padding:8px 11px;font-size:14.6px}
+.nav{gap:2px}
+.btn-sm{padding:9px 14px;font-size:14.2px}
+.lang button{font-size:12.5px;padding:6px 10px}
+.lang button[lang="ar"]{font-size:13px;padding:5px 10px}
+@media(max-width:1100px){
+  .nav{position:fixed;inset:70px 0 auto 0;background:var(--paper-2);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 22px 18px;display:none;gap:2px;box-shadow:var(--shadow)}
+  .nav.open{display:flex}
+  .nav a{padding:13px 10px;font-size:16px;border-bottom:1px solid var(--line-soft)}
+  .nav .btn{margin-top:12px;padding:13px 22px;font-size:15.5px}
+  .burger{display:inline-flex}
+}
+
+@media(max-width:1140px){
+  .nav{position:fixed;inset:70px 0 auto 0;background:var(--paper-2);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 22px 18px;display:none;gap:2px;box-shadow:var(--shadow)}
+  .nav.open{display:flex}
+  .nav a{padding:13px 10px;font-size:16px;border-bottom:1px solid var(--line-soft)}
+  .nav .btn{margin-top:12px;padding:13px 22px;font-size:15.5px}
+  .burger{display:inline-flex}
+}
+@media(max-width:520px){.brand span span{display:none}.top .wrap{gap:10px}}
+@media(max-width:400px){
+  .smp{padding:18px 16px}
+  .smp .box{padding:12px 13px;font-size:14px}
+  .smp .doi{font-size:12.4px}
+  .smp .why{font-size:13px}
+}
+
+.smp{min-width:0}
+.smp .row{min-width:0}
+.smp .box{min-width:0}
+@media(max-width:380px){.smp .doi{font-size:11.4px}}
+
+/* nav CTA: keep the label readable (a.nav a out-specified .btn-primary) */
+.nav a.btn-primary,.nav a.btn-primary:hover{color:#fdfaf2}
+</style>
+</head>
+<body>
+<a class="skip" id="skip" href="#main-ar">تجاوز إلى المحتوى</a>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+<div data-lang="ar" dir="rtl" lang="ar">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top-ar" aria-label="مِداد — الصفحة الرئيسية">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.2c2.4 3.4 4.3 6 4.3 8.4a4.3 4.3 0 1 1-8.6 0c0-2.4 1.9-5 4.3-8.4z" fill="#c79a4b"/><path d="M12 8.6v9" stroke="#12181c" stroke-width="1.4" stroke-linecap="round"/></svg>
+      </span>
+      <span>
+        <b>مِداد</b>
+        <span>خدمات أكاديمية وتحريرية</span>
+      </span>
+    </a>
+    <button class="burger" id="burger-ar" aria-label="القائمة" aria-expanded="false" aria-controls="nav-ar"><span></span></button>
+    <nav class="nav" id="nav-ar" aria-label="التنقل الرئيسي">
+      <a href="#services-ar">الخدمات</a>
+      <a href="#how-ar">طريقة العمل</a>
+      <a href="#samples-ar">نماذج</a>
+      <a href="#pricing-ar">التكلفة</a>
+      <a href="#channels-ar">أين يُطلب</a>
+      <a href="#faq-ar">أسئلة</a>
+      <a class="btn btn-primary btn-sm" href="mailto:sabeurzekri55@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%E2%80%94%20%D9%85%D9%90%D8%AF%D8%A7%D8%AF">اطلب عرض سعر</a>
+    </nav>
+    <div class="lang" role="group" aria-label="اللغة">
+      <button type="button" data-set="ar" class="on" aria-pressed="true" lang="ar">عربي</button>
+      <button type="button" data-set="en">English</button>
+    </div>
+  </div>
+</header>
+
+<main id="main-ar">
+<section class="hero" id="top-ar">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">تحرير · تدقيق · دعم بحثي · محتوى</span>
+      <h1>بحثُك يستحق صياغةً <em>تليق بجهدك</em>.</h1>
+      <p class="lead">أُصلح اللغة، وأضبط المراجع، وأشرح لك كيف تبني بحثك بنفسك. لا أكتب مكانك، ولا أبيعك وعدًا بدرجة. أعمل بالعربية والإنجليزية مع الطلاب والباحثين والمدارس.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="mailto:sabeurzekri55@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%E2%80%94%20%D9%85%D9%90%D8%AF%D8%A7%D8%AF">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+          اطلب عرض سعر
+        </a>
+        <a class="btn btn-ghost" href="#services-ar">تعرّف على الخدمات</a>
+      </div>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> سعر ثابت قبل البدء</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> تسليم في الموعد</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> مراجعة مجانية بعد التسليم</li>
+      </ul>
+    </div>
+    <div class="sample-card" aria-label="مثال على التدقيق">
+      <span class="tag">نموذج تدقيق</span>
+      <h3>جملة قبل التحرير وبعده</h3>
+      <span class="line before ar"><b style="font-size:11.5px;letter-spacing:.6px;display:block;color:#9a8f82;margin-bottom:4px">قبل</b><s>ومن خلال هذه الدراسة تم التوصل إلى أنه يوجد صعوبات كثيرة جدًا تواجه الطلاب في الكتابة.</s></span>
+      <span class="line after ar"><b style="font-size:11.5px;letter-spacing:.6px;display:block;color:#124f47;margin-bottom:4px">بعد</b>أظهرت الدراسة أن الطلاب يواجهون صعوبات متعددة في الكتابة الأكاديمية.</span>
+      <p class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg> حذف الحشو والتكرار، وإسناد الفعل إلى الدراسة بدلًا من «تم التوصل».</p>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div class="wrap">
+    <span>تصحيح لغوي وإملائي</span><span>مراجع APA / MLA / Chicago</span><span>خطة بحث وهيكل</span><span>تلخيص مصادر</span><span>دروس فردية</span><span>محتوى تعليمي</span>
+  </div>
+</div>
+<section id="services-ar">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">الخدمات</span>
+      <h2>خمس خدمات، وحدود واضحة لكل واحدة</h2>
+      <p>كل خدمة مكتوبة بما تشمله وما لا تشمله، حتى تعرف قبل أن تدفع ما الذي ستحصل عليه بالضبط.</p>
+    </div>
+    <div class="services">
+      <article class="svc rv">
+        <span class="num">٠١</span>
+        <h3>تحرير وتدقيق</h3>
+        <p>أقرأ نصك سطرًا سطرًا: القواعد، الترقيم، اتساق المصطلحات، وبناء الجملة. أُصلح ما يُشتّت القارئ وأترك صوتك كما هو.</p>
+        <ul>
+          <li>تصحيح لغوي وإملائي وترقيم</li>
+          <li>إعادة صياغة الجمل الركيكة دون تغيير المعنى</li>
+          <li>توحيد المصطلحات والمفاتيح عبر النص</li>
+          <li>تنسيق المراجع: APA / MLA / Chicago</li>
+          <li>تقرير بأهم التغييرات وأسبابها</li>
+        </ul>
+        <div class="fit"><b>مناسب لـ:</b> أبحاث التخرج، المقالات الأكاديمية، أوراق المؤتمر، والملفات التي سترسلها لجهة رسمية.</div>
+      </article>
+
+      <article class="svc rv">
+        <span class="num">٠٢</span>
+        <h3>دروس دعم وشرح</h3>
+        <p>لا أُسلّمك بحثًا. أعلّمك كيف تكتبه: من اختيار الموضوع إلى صياغة السؤال، وخطة البحث، والاقتباس، وتوثيق المصادر.</p>
+        <ul>
+          <li>جلسة فردية ٦٠ دقيقة عبر الإنترنت</li>
+          <li>خطة عمل مكتوبة تصلك بعد الجلسة</li>
+          <li>تمارين قصيرة على نصّك أنت</li>
+          <li>متابعة بالبريد لمدة أسبوع</li>
+        </ul>
+        <div class="fit"><b>مناسب لـ:</b> طالب يتعثّر في البداية، أو يريد تحسين أسلوبه قبل موعد التسليم.</div>
+      </article>
+
+      <article class="svc rv">
+        <span class="num">٠٣</span>
+        <h3>مساعدة بحثية</h3>
+        <p>أجمع لك المصادر الموثوقة وألخّصها وأرتّبها في خريطة، فتبدأ الكتابة وأنت تعرف أين تقف وما ينقصك.</p>
+        <ul>
+          <li>قائمة مصادر مع تقييم موجز لكل مصدر</li>
+          <li>ملخص من صفحة إلى صفحتين لكل مرجع</li>
+          <li>خريطة أفكار وهيكل بحث مقترح</li>
+          <li>المراجع مصاغة وجاهزة للصق</li>
+        </ul>
+        <div class="fit"><b>مناسب لـ:</b> مرحلة الإعداد، أو حين تتوه بين عشرات المصادر ولا تعرف أيها يستحق القراءة.</div>
+      </article>
+
+      <article class="svc rv">
+        <span class="num">٠٤</span>
+        <h3>نماذج تعليمية</h3>
+        <p>أمثلة محلولة تُقرأ للفهم لا للتسليم: نموذج بحث قصير مع تعليقات تشرح لماذا كُتب كل جزء بهذه الطريقة.</p>
+        <ul>
+          <li>نموذج في تخصصك أنت</li>
+          <li>تعليقات على المقدمة والمنهجية والنتائج</li>
+          <li>قائمة أخطاء شائعة وكيف تتجنبها</li>
+          <li>تمرين مطابق مع مفتاح تصحيح</li>
+        </ul>
+        <div class="fit"><b>مناسب لـ:</b> الاستعداد للامتحان، أو من يريد أن يرى الشكل الصحيح كاملًا قبل أن يكتب.</div>
+      </article>
+
+      <article class="svc rv" style="grid-column:1/-1">
+        <span class="num">٠٥</span>
+        <h3>كتابة محتوى</h3>
+        <p>مقالات ومدونات ومحتوى تعليمي لمواقع المدارس والمراكز والمنصات: بلغة واضحة، وبنية تُقرأ، ومصادر عند الحاجة.</p>
+        <ul class="cols2">
+          <li>مقال من ٨٠٠ إلى ٢٠٠٠ كلمة</li>
+          <li>عنوان ووصف مناسب للبحث</li>
+          <li>مسودة أولى وتعديل واحد</li>
+          <li>نسخة جاهزة للنشر بصيغة Word</li>
+        </ul>
+        <div class="fit"><b>مناسب لـ:</b> مواقع المدارس، المدونات التعليمية، صفحات الخدمات، والنشرات الدورية.</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how-ar" style="background:rgba(255,253,247,.55);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">طريقة العمل</span>
+      <h2>أربع خطوات، ولا مفاجآت في المنتصف</h2>
+      <p>تعرف السعر والمدة قبل أن تدفع، وتعرف ما ستستلمه قبل أن تطلب.</p>
+    </div>
+    <div class="steps rv">
+      <div class="step">
+        <div class="n">١</div>
+        <h3>أرسل الملف</h3>
+        <p>اكتب نوع الخدمة، وعدد الصفحات، والموعد النهائي، وأرفق الملف إن وُجد.</p>
+      </div>
+      <div class="step">
+        <div class="n">٢</div>
+        <h3>تشخيص وتقدير</h3>
+        <p>أقرأ الملف وأرسل لك رأيًا صريحًا: ما يحتاج عملًا، وما لا يحتاج. مع سعر ثابت ومدة تسليم.</p>
+      </div>
+      <div class="step">
+        <div class="n">٣</div>
+        <h3>العمل</h3>
+        <p>أنفّذ المتفق عليه، وأسألك حين يظهر ما يحتاج قرارك، ولا أفترض نيابة عنك.</p>
+      </div>
+      <div class="step">
+        <div class="n">٤</div>
+        <h3>التسليم والمراجعة</h3>
+        <p>تستلم النسخة المعدّلة وتقرير التغييرات، ولك تعديلات مجانية خلال ثلاثة أيام.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="ethics-ar">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">حدودي</span>
+      <h2>ما لا أفعله، مكتوب صراحةً</h2>
+      <p>الضمير في هذا العمل ليس شعارًا. هذه حدود ثابتة أعمل بها مع كل طالب ومع كل جهة.</p>
+    </div>
+    <div class="eth rv">
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m8.5 8.5 7 7m0-7-7 7"/></svg>
+        <p><b>لا أكتب بحثًا ليُسلَّم باسمك</b>التحرير والدعم والتدريب نعم، أما الكتابة بدلًا عنك فلا.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m8.5 8.5 7 7m0-7-7 7"/></svg>
+        <p><b>لا أضمن درجة</b>ولا أتنبأ بنتيجة تقييم. ما أضمنه: لغة سليمة، مراجع مضبوطة، وتسليم في الموعد.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m8.5 8.5 7 7m0-7-7 7"/></svg>
+        <p><b>لا أغيّر معنى كلامك</b>ولا أضيف نتائج لم تُجرِها، ولا مصدرًا لم تقرأه.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m8.5 8.5 7 7m0-7-7 7"/></svg>
+        <p><b>لا أنشر ملفك</b>ولا أضعه في معرض أعمالي دون إذنك الكتابي، ولا أشاركه مع أي طرف ثالث.</p>
+      </div>
+      <div style="grid-column:1/-1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m8.5 8.5 7 7m0-7-7 7"/></svg>
+        <p><b>أرفض الطلب المخالف</b>إذا كان ما تطلبه يخالف سياسة جامعتك في النزاهة الأكاديمية، أقول لك ذلك وأقترح البديل المفيد.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="samples-ar">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">نماذج</span>
+      <h2>ثلاثة أمثلة صغيرة تُظهر الفرق</h2>
+      <p>أمثلة حقيقية على نوع التعديل: لا تُغيّر فكرتك، بل تجعلها تُقرأ كما تستحق.</p>
+    </div>
+    <div class="samples">
+      <article class="smp rv">
+        <h3>١. مرجع بأسلوب APA</h3>
+        <div class="row">
+          <div class="box b"><span>قبل</span>Smith, J. (2020). Learning styles. Journal of Education, 12, 45-60.</div>
+          <div class="box a"><span>بعد</span>Smith, J. A. (2020). Learning styles and student outcomes. <i>Journal of Education, 12</i>(3), 45–60. <span class="doi">https://doi.org/10.1037/edu0000123</span></div>
+        </div>
+        <p class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg> الاسم الأول كاملًا، عنوان المقال لا المجلة، رقم العدد، المدى بشرطة طويلة، ومعرّف DOI.</p>
+      </article>
+
+      <article class="smp rv">
+        <h3>٢. جملة أكاديمية</h3>
+        <div class="row">
+          <div class="box b ar"><span>قبل</span>أنا أعتقد أن هذا الموضوع مهم جدًا جدًا ويجب على الجميع الاهتمام به.</div>
+          <div class="box a ar"><span>بعد</span>يُعدّ هذا الموضوع محوريًا في الأدبيات الحديثة، إذ يتقاطع مع قضايا التعلّم والتحصيل.</div>
+        </div>
+        <p class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg> حذف ضمير المتكلم، وتقدير درجة التأكيد، واستبدال التكرار بمفردة أدق.</p>
+      </article>
+
+      <article class="smp rv">
+        <h3>٣. عنوان بحث</h3>
+        <div class="row">
+          <div class="box b ar"><span>قبل</span>الكتابة</div>
+          <div class="box a ar"><span>بعد</span>أثر التغذية الراجعة المكتوبة على دقة الاستخدام النحوي لدى طلاب الصف الحادي عشر في مسقط</div>
+        </div>
+        <p class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg> المتغيّر المستقل والتابع، والفئة، والمكان: عنوان يمكن البحث فيه فعلًا.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="pricing-ar" style="background:rgba(255,253,247,.55);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">التكلفة</span>
+      <h2>كيف يُحسب السعر</h2>
+      <p>لا أُعلن أسعارًا ثابتة لأن كل ملف يختلف. لكن طريقة الحساب واضحة، والرقم الذي يصلك نهائي.</p>
+    </div>
+    <div class="price-grid">
+      <ul class="factors rv">
+        <li><b>حجم الملف</b><span>عدد الكلمات والصفحات، وكثافة المراجع فيه.</span></li>
+        <li><b>درجة التدخل</b><span>تدقيق سطحي أم تحرير كامل يعيد بناء الجمل.</span></li>
+        <li><b>نظام التوثيق</b><span>APA أو MLA أو Chicago، وهل المراجع بحاجة إلى إعادة صياغة كاملة.</span></li>
+        <li><b>الموعد</b><span>التسليم العاجل يكلّف أكثر، لأنه يأخذ وقتًا من أعمال أخرى.</span></li>
+      </ul>
+      <aside class="quote rv">
+        <h3>قبل أن تدفع، تعرف الرقم</h3>
+        <p>أرسل الملف أو وصفًا له، وأرسل لك عرضًا واحدًا: السعر، والمدة، وما سأفعله بالضبط. إن قلّ العمل بعد القراءة، قلّ السعر.</p>
+        <div class="big">لا زيادة بعد الاتفاق، ولا بند يظهر في المنتصف. وإن لم يعجبك العرض، لا شيء عليك.</div>
+        <a class="btn btn-primary" style="margin-top:18px;width:100%" href="mailto:sabeurzekri55@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%E2%80%94%20%D9%85%D9%90%D8%AF%D8%A7%D8%AF">اطلب عرضًا لملفك</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="channels-ar">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">أين يُطلب هذا العمل</span>
+      <h2>القنوات التي يصل منها الطلب فعلًا</h2>
+      <p>هذه هي الأماكن التي يُبحث فيها عن تحرير وتدقيق ودعم بحثي، وما يميّز كل واحدة عمليًا.</p>
+    </div>
+    <div class="chan rv">
+      <article class="ch">
+        <h3>Fiverr <i>عالمي</i></h3>
+        <p>طلبات سريعة من طلاب وباحثين. المطلوب عنوان خدمة دقيق مثل «Academic editing and proofreading» ومعرض أعمال صغير يوضح الفرق قبل وبعد.</p>
+      </article>
+      <article class="ch">
+        <h3>Upwork <i>عالمي</i></h3>
+        <p>مشاريع أطول من باحثين ومؤسسات تعليمية. تحتاج ملفًا تخصصيًا، وعيّنة كتابة، وسعرًا بالساعة أو بالمشروع.</p>
+      </article>
+      <article class="ch">
+        <h3>خمسات <i>عربي</i></h3>
+        <p>منصة عربية بخدمات تبدأ من خمسة دولارات. مناسبة للبدء وبناء التقييمات، والطلب على التلخيص وتنسيق الأبحاث موجود.</p>
+      </article>
+      <article class="ch">
+        <h3>مستقل <i>عربي</i></h3>
+        <p>مشاريع عربية أكبر وميزانيات أعلى، خصوصًا المحتوى التعليمي وتنسيق الرسائل الجامعية.</p>
+      </article>
+      <article class="ch">
+        <h3>مجموعات فيسبوك <i>عُمان ومصر</i></h3>
+        <p>مجموعات الطلاب والمعلمين: الطلب مباشر وسريع، لكنه يحتاج حضورًا منتظمًا وصبرًا حتى يثق الناس بك.</p>
+      </article>
+      <article class="ch">
+        <h3>مدارس ومراكز تعليمية <i>محلي</i></h3>
+        <p>عقود شهرية للمحتوى والتدقيق. أقرب طريق: عرض مكتوب من صفحة واحدة يشرح الخدمات والأسعار ونماذج قصيرة.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq-ar" style="background:rgba(255,253,247,.55);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">أسئلة شائعة</span>
+      <h2>ما يُسأل عنه قبل البدء</h2>
+    </div>
+    <div class="faq rv">
+      <details>
+        <summary>هل تكتب البحث كاملًا؟</summary>
+        <div class="ans">لا. التحرير والتدقيق والدعم البحثي والدروس نعم، أما كتابة بحث ليُسلَّم باسمك فلا. أعرض عليك بدلًا منها جلسة تعلّمك كيف تكتبه، أو خطة عمل تمشي عليها وحدك.</div>
+      </details>
+      <details>
+        <summary>ما الذي يضمن لي الدرجة؟</summary>
+        <div class="ans">لا أحد يضمن درجة، ومن يقول ذلك يبيعك وهمًا. ما أضمنه: لغة سليمة، ومراجع مضبوطة حسب النظام المطلوب، وتسليم في الموعد المتفق عليه.</div>
+      </details>
+      <details>
+        <summary>كيف أرسل الملف، وبأي صيغة؟</summary>
+        <div class="ans">عبر البريد الإلكتروني. الصيغ المقبولة: Word وPDF وGoogle Docs. أرسل مع الملف: نوع الخدمة، وعدد الصفحات، والموعد النهائي، وأي تعليمات من أستاذك أو جامعتك.</div>
+      </details>
+      <details>
+        <summary>كم يستغرق العمل؟</summary>
+        <div class="ans">من يومين إلى خمسة أيام عمل حسب حجم الملف ودرجة التدخل. التسليم العاجل ممكن مقابل سعر أعلى، ويُتفق عليه قبل البدء.</div>
+      </details>
+      <details>
+        <summary>هل تعمل بالإنجليزية؟</summary>
+        <div class="ans">نعم، عربي وإنجليزي، بما في ذلك تنسيق المراجع الإنجليزية وفق APA وMLA وChicago.</div>
+      </details>
+      <details>
+        <summary>ماذا عن السرية؟</summary>
+        <div class="ans">ملفك لا يُنشر ولا يُشارك مع أي طرف ثالث، ولا يُستخدم في معرض أعمالي إلا بإذنك الكتابي.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact-ar">
+  <div class="wrap">
+    <div class="contact-wrap rv">
+      <div class="contact-grid">
+        <div>
+          <h2>أرسل الملف ورسالة قصيرة</h2>
+          <p>أقرأ كل رسالة بنفسي وأردّ عليك. اكتب لي نوع الخدمة التي تحتاجها، وسأقول لك بصراحة ما يناسب ملفك وما لا يناسب.</p>
+          <a class="mail" href="mailto:sabeurzekri55@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%E2%80%94%20%D9%85%D9%90%D8%AF%D8%A7%D8%AF">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+            <span dir="ltr">sabeurzekri55@gmail.com</span>
+          </a>
+          <br>
+          <button class="copy" id="copyBtn-ar" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H6a2 2 0 0 0-2 2v7.5A2.5 2.5 0 0 0 6.5 15"/></svg>
+            نسخ البريد
+          </button>
+        </div>
+        <div class="checklist">
+          <h3>اكتب في رسالتك</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> نوع الخدمة المطلوبة</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> عدد الصفحات أو الكلمات</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> الموعد النهائي</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> نظام التوثيق المطلوب، إن وُجد</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> الملف نفسه، أو مقتطف منه</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>مِداد</b> — خدمات أكاديمية وتحريرية</div>
+    <div>لا نكتب الأبحاث بدلًا عن الطالب.</div>
+    <div>© <span id="year-ar">2026</span> جميع الحقوق محفوظة</div>
+  </div>
+</footer>
+</div>
+<div data-lang="en" dir="ltr" lang="en">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top-en" aria-label="Midad — home">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.2c2.4 3.4 4.3 6 4.3 8.4a4.3 4.3 0 1 1-8.6 0c0-2.4 1.9-5 4.3-8.4z" fill="#c79a4b"/><path d="M12 8.6v9" stroke="#12181c" stroke-width="1.4" stroke-linecap="round"/></svg>
+      </span>
+      <span>
+        <b>Midad</b>
+        <span>Academic &amp; editorial services</span>
+      </span>
+    </a>
+    <button class="burger" id="burger-en" aria-label="Menu" aria-expanded="false" aria-controls="nav-en"><span></span></button>
+    <nav class="nav" id="nav-en" aria-label="Main navigation">
+      <a href="#services-en">Services</a>
+      <a href="#how-en">How it works</a>
+      <a href="#samples-en">Samples</a>
+      <a href="#pricing-en">Pricing</a>
+      <a href="#channels-en">Where to order</a>
+      <a href="#faq-en">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="mailto:sabeurzekri55@gmail.com?subject=Service%20request%20%E2%80%94%20Midad">Request a quote</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="ar" lang="ar">عربي</button>
+      <button type="button" data-set="en" class="on" aria-pressed="true">English</button>
+    </div>
+  </div>
+</header>
+
+<main id="main-en">
+<section class="hero" id="top-en">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Editing · Proofreading · Research support · Content</span>
+      <h1>Your research deserves writing <em>worthy of the work</em>.</h1>
+      <p class="lead">I fix the language, put the references in order, and show you how to build your own research. I do not write it in your place, and I do not sell you a promise of a grade. Arabic and English, for students, researchers and schools.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="mailto:sabeurzekri55@gmail.com?subject=Service%20request%20%E2%80%94%20Midad">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+          Request a quote
+        </a>
+        <a class="btn btn-ghost" href="#services-en">See the services</a>
+      </div>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> Fixed price before we start</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> Delivered on the agreed date</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> Free revision after delivery</li>
+      </ul>
+    </div>
+    <div class="sample-card" aria-label="An editing example">
+      <span class="tag">Editing sample</span>
+      <h3>One sentence, before and after</h3>
+      <span class="line before"><b style="font-size:11.5px;letter-spacing:.6px;display:block;color:#9a8f82;margin-bottom:4px">BEFORE</b><s>And through this study it was found that there are a lot of very many difficulties that students face in the writing.</s></span>
+      <span class="line after"><b style="font-size:11.5px;letter-spacing:.6px;display:block;color:#124f47;margin-bottom:4px">AFTER</b>The study found that students face several difficulties in academic writing.</span>
+      <p class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg> Cut the filler and the repetition, and gave the finding to the study instead of “it was found”.</p>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div class="wrap">
+    <span>Language and spelling</span><span>APA / MLA / Chicago</span><span>Research plans</span><span>Source summaries</span><span>One-to-one tutoring</span><span>Educational content</span>
+  </div>
+</div>
+<section id="services-en">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Services</span>
+      <h2>Five services, with clear limits on each</h2>
+      <p>Every service says what it includes and what it leaves out, so you know exactly what you are paying for before you pay.</p>
+    </div>
+    <div class="services">
+      <article class="svc rv">
+        <span class="num">01</span>
+        <h3>Editing and proofreading</h3>
+        <p>I read your text line by line: grammar, punctuation, consistent terminology, sentence structure. I fix what distracts the reader and leave your voice as it is.</p>
+        <ul>
+          <li>Language, spelling and punctuation correction</li>
+          <li>Rewriting weak sentences without changing the meaning</li>
+          <li>Consistent terms and key words throughout</li>
+          <li>Reference formatting: APA / MLA / Chicago</li>
+          <li>A short report of the main changes and the reason for each</li>
+        </ul>
+        <div class="fit"><b>Good for:</b> graduation theses, academic articles, conference papers, and any document you send to an official body.</div>
+      </article>
+
+      <article class="svc rv">
+        <span class="num">02</span>
+        <h3>Tutoring and explanation</h3>
+        <p>I do not hand you a finished paper. I teach you how to write it: choosing the topic, framing the question, the research plan, quoting, and documenting sources.</p>
+        <ul>
+          <li>A 60-minute one-to-one session online</li>
+          <li>A written work plan sent after the session</li>
+          <li>Short exercises on your own text</li>
+          <li>One week of follow-up by email</li>
+        </ul>
+        <div class="fit"><b>Good for:</b> a student stuck at the beginning, or one who wants to improve their style before the deadline.</div>
+      </article>
+
+      <article class="svc rv">
+        <span class="num">03</span>
+        <h3>Research assistance</h3>
+        <p>I gather reliable sources, summarise them, and arrange them on a map, so you begin writing knowing where you stand and what is still missing.</p>
+        <ul>
+          <li>A source list with a short assessment of each one</li>
+          <li>A one to two page summary per source</li>
+          <li>An idea map and a suggested research structure</li>
+          <li>References formatted and ready to paste</li>
+        </ul>
+        <div class="fit"><b>Good for:</b> the preparation stage, or when you are lost among dozens of sources and cannot tell which ones deserve reading.</div>
+      </article>
+
+      <article class="svc rv">
+        <span class="num">04</span>
+        <h3>Study models</h3>
+        <p>Worked examples read for understanding, not for submission: a short model paper with comments explaining why each part is written the way it is.</p>
+        <ul>
+          <li>A model in your own field</li>
+          <li>Comments on the introduction, the method and the results</li>
+          <li>A list of common mistakes and how to avoid them</li>
+          <li>A matching exercise with an answer key</li>
+        </ul>
+        <div class="fit"><b>Good for:</b> exam preparation, or anyone who wants to see the correct shape in full before writing.</div>
+      </article>
+
+      <article class="svc rv" style="grid-column:1/-1">
+        <span class="num">05</span>
+        <h3>Content writing</h3>
+        <p>Articles, blogs and educational content for school sites, centres and platforms: plain language, a structure that reads well, and sources where they are needed.</p>
+        <ul class="cols2">
+          <li>An article of 800 to 2,000 words</li>
+          <li>A title and description suited to search</li>
+          <li>A first draft and one round of edits</li>
+          <li>A publish-ready Word file</li>
+        </ul>
+        <div class="fit"><b>Good for:</b> school websites, education blogs, service pages and newsletters.</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how-en" style="background:rgba(255,253,247,.55);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">How it works</span>
+      <h2>Four steps, and no surprises in the middle</h2>
+      <p>You know the price and the timeline before you pay, and you know what you will receive before you ask.</p>
+    </div>
+    <div class="steps rv">
+      <div class="step">
+        <div class="n">1</div>
+        <h3>Send the file</h3>
+        <p>Tell me the service, the page count and your deadline, and attach the file if you have one.</p>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <h3>Assessment and quote</h3>
+        <p>I read the file and give you a straight answer: what needs work and what does not, with a fixed price and a delivery date.</p>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <h3>The work</h3>
+        <p>I do what we agreed, and I ask you when something needs your decision. I do not decide in your place.</p>
+      </div>
+      <div class="step">
+        <div class="n">4</div>
+        <h3>Delivery and revision</h3>
+        <p>You receive the revised file and a report of the changes, and revisions are free for three days.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="ethics-en">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">My limits</span>
+      <h2>What I do not do, stated plainly</h2>
+      <p>Conscience in this work is not a slogan. These are fixed limits I hold with every student and every institution.</p>
+    </div>
+    <div class="eth rv">
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m8.5 8.5 7 7m0-7-7 7"/></svg>
+        <p><b>I do not write a paper for you to submit</b>Editing, support and tutoring, yes. Writing in your place, no.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m8.5 8.5 7 7m0-7-7 7"/></svg>
+        <p><b>I do not guarantee a grade</b>I do not predict how an assessor will mark. What I do stand behind: correct language, sound references, and delivery on time.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m8.5 8.5 7 7m0-7-7 7"/></svg>
+        <p><b>I do not change what you mean</b>I add no result you did not obtain, and no source you have not read.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m8.5 8.5 7 7m0-7-7 7"/></svg>
+        <p><b>I do not publish your file</b>It does not go into my portfolio without your written permission, and it is shared with no third party.</p>
+      </div>
+      <div style="grid-column:1/-1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m8.5 8.5 7 7m0-7-7 7"/></svg>
+        <p><b>I turn down the request that crosses the line</b>If what you are asking for conflicts with your university's academic integrity policy, I say so and offer the useful alternative.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="samples-en">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Samples</span>
+      <h2>Three small examples that show the difference</h2>
+      <p>Real examples of the kind of edit: it does not change your idea, it makes the idea read as it deserves.</p>
+    </div>
+    <div class="samples">
+      <article class="smp rv">
+        <h3>1. An APA reference</h3>
+        <div class="row">
+          <div class="box b"><span>BEFORE</span>Smith, J. (2020). Learning styles. Journal of Education, 12, 45-60.</div>
+          <div class="box a"><span>AFTER</span>Smith, J. A. (2020). Learning styles and student outcomes. <i>Journal of Education, 12</i>(3), 45–60. <span class="doi">https://doi.org/10.1037/edu0000123</span></div>
+        </div>
+        <p class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg> Full first name, the article title rather than the journal, the issue number, an en dash for the range, and the DOI.</p>
+      </article>
+
+      <article class="smp rv">
+        <h3>2. An academic sentence</h3>
+        <div class="row">
+          <div class="box b"><span>BEFORE</span>I think that this topic is very very important and everybody should pay attention to it.</div>
+          <div class="box a"><span>AFTER</span>The topic is central to recent literature, where it meets questions of learning and achievement.</div>
+        </div>
+        <p class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg> Removed the first person, calibrated the strength of the claim, and replaced repetition with a more exact word.</p>
+      </article>
+
+      <article class="smp rv">
+        <h3>3. A research title</h3>
+        <div class="row">
+          <div class="box b"><span>BEFORE</span>Writing</div>
+          <div class="box a"><span>AFTER</span>The effect of written feedback on grammatical accuracy among eleventh-grade students in Muscat</div>
+        </div>
+        <p class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg> Independent and dependent variable, the group, and the place: a title someone could actually search for.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="pricing-en" style="background:rgba(255,253,247,.55);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Pricing</span>
+      <h2>How the price is worked out</h2>
+      <p>I do not publish fixed prices, because every file is different. But the way it is calculated is clear, and the figure you receive is final.</p>
+    </div>
+    <div class="price-grid">
+      <ul class="factors rv">
+        <li><b>File size</b><span>Word and page count, and how dense the references are.</span></li>
+        <li><b>Level of intervention</b><span>A light proofread, or a full edit that rebuilds sentences.</span></li>
+        <li><b>Citation style</b><span>APA, MLA or Chicago, and whether the references need rebuilding entirely.</span></li>
+        <li><b>Deadline</b><span>Rush delivery costs more, because it takes time away from other work.</span></li>
+      </ul>
+      <aside class="quote rv">
+        <h3>You know the figure before you pay</h3>
+        <p>Send the file, or a description of it, and you get one quote: the price, the timeline, and exactly what I will do. If the work turns out smaller after reading, the price goes down.</p>
+        <div class="big">No increase after we agree, and no line item that appears halfway through. If you do not like the quote, you owe nothing.</div>
+        <a class="btn btn-primary" style="margin-top:18px;width:100%" href="mailto:sabeurzekri55@gmail.com?subject=Quote%20request%20%E2%80%94%20Midad">Ask for a quote on your file</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="channels-en">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Where this work is ordered</span>
+      <h2>The channels orders actually come through</h2>
+      <p>These are the places where editing, proofreading and research support are looked for, and what each one is like in practice.</p>
+    </div>
+    <div class="chan rv">
+      <article class="ch">
+        <h3>Fiverr <i>Global</i></h3>
+        <p>Fast orders from students and researchers. What it takes: a precise service title such as “Academic editing and proofreading”, and a small portfolio that shows the before and after.</p>
+      </article>
+      <article class="ch">
+        <h3>Upwork <i>Global</i></h3>
+        <p>Longer projects from researchers and educational institutions. You need a specialist profile, a writing sample, and an hourly or fixed project rate.</p>
+      </article>
+      <article class="ch">
+        <h3>Khamsat <i>Arabic</i></h3>
+        <p>An Arabic platform where services start at five dollars. Good for starting out and building reviews, and the demand for summarising and thesis formatting is there.</p>
+      </article>
+      <article class="ch">
+        <h3>Mostaql <i>Arabic</i></h3>
+        <p>Larger Arabic projects with bigger budgets, especially educational content and thesis formatting.</p>
+      </article>
+      <article class="ch">
+        <h3>Facebook groups <i>Oman &amp; Egypt</i></h3>
+        <p>Student and teacher groups: the demand is direct and quick, but it needs a regular presence and patience before people trust you.</p>
+      </article>
+      <article class="ch">
+        <h3>Schools and centres <i>Local</i></h3>
+        <p>Monthly contracts for content and proofreading. The shortest route is a one-page written proposal with the services, prices and short samples.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq-en" style="background:rgba(255,253,247,.55);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">FAQ</span>
+      <h2>What people ask before they start</h2>
+    </div>
+    <div class="faq rv">
+      <details>
+        <summary>Do you write the whole paper?</summary>
+        <div class="ans">No. Editing, proofreading, research support and tutoring, yes. Writing a paper for you to submit, no. Instead I offer a session that teaches you how to write it, or a work plan you follow on your own.</div>
+      </details>
+      <details>
+        <summary>What guarantees my grade?</summary>
+        <div class="ans">Nobody can guarantee a grade, and anyone who does is selling you an illusion. What I stand behind: correct language, references formatted to the style you are required to use, and delivery on the agreed date.</div>
+      </details>
+      <details>
+        <summary>How do I send the file, and in what format?</summary>
+        <div class="ans">By email. Accepted formats: Word, PDF and Google Docs. Send with the file: the service you need, the page count, the deadline, and any instructions from your professor or university.</div>
+      </details>
+      <details>
+        <summary>How long does it take?</summary>
+        <div class="ans">Two to five working days, depending on the size of the file and the level of intervention. Rush delivery is possible at a higher price, agreed before we start.</div>
+      </details>
+      <details>
+        <summary>Do you work in English?</summary>
+        <div class="ans">Yes, Arabic and English, including English references formatted in APA, MLA and Chicago.</div>
+      </details>
+      <details>
+        <summary>What about confidentiality?</summary>
+        <div class="ans">Your file is not published, not shared with any third party, and not used in my portfolio without your written permission.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact-en">
+  <div class="wrap">
+    <div class="contact-wrap rv">
+      <div class="contact-grid">
+        <div>
+          <h2>Send the file with a short message</h2>
+          <p>I read every message myself and reply to you. Tell me which service you need, and I will say plainly what suits your file and what does not.</p>
+          <a class="mail" href="mailto:sabeurzekri55@gmail.com?subject=Service%20request%20%E2%80%94%20Midad">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+            <span dir="ltr">sabeurzekri55@gmail.com</span>
+          </a>
+          <br>
+          <button class="copy" id="copyBtn-en" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H6a2 2 0 0 0-2 2v7.5A2.5 2.5 0 0 0 6.5 15"/></svg>
+            Copy email
+          </button>
+        </div>
+        <div class="checklist">
+          <h3>Include in your message</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> The service you need</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> Page or word count</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> Your deadline</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> The citation style required, if any</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12.5 5 5L20 6.5"/></svg> The file itself, or an extract from it</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Midad</b> — academic and editorial services</div>
+    <div>Research is not written in the student's place.</div>
+    <div>© <span id="year-en">2026</span> All rights reserved</div>
+  </div>
+</footer>
+</div>
+<script>
+(function(){
+  var KEY='midad-lang', html=document.documentElement;
+  var TITLES={ar:'مِداد — تحرير وتدقيق ودعم بحثي',en:'Midad — Editing, proofreading and research support'};
+  var SKIP={ar:'تجاوز إلى المحتوى',en:'Skip to content'};
+  function cur(){return html.getAttribute('lang')==='en'?'en':'ar';}
+  function setLang(l,persist){
+    html.setAttribute('lang',l);
+    html.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    document.title=TITLES[l];
+    [].forEach.call(document.querySelectorAll('.lang button'),function(b){
+      var on=b.getAttribute('data-set')===l;
+      b.classList.toggle('on',on);
+      b.setAttribute('aria-pressed',on?'true':'false');
+    });
+    var skip=document.getElementById('skip');
+    if(skip){skip.setAttribute('href','#main-'+l);skip.textContent=SKIP[l];}
+    [].forEach.call(document.querySelectorAll('[data-lang="'+l+'"] .rv'),function(el){el.classList.add('in');});
+    if(persist){try{localStorage.setItem(KEY,l);}catch(e){}}
+  }
+  var saved=null,qp=null;
+  try{saved=localStorage.getItem(KEY);}catch(e){}
+  try{qp=new URLSearchParams(location.search).get('lang');}catch(e){}
+  setLang((qp==='en'||qp==='ar')?qp:(saved==='en'?'en':'ar'),false);
+
+  /* language buttons */
+  [].forEach.call(document.querySelectorAll('.lang button'),function(b){
+    b.addEventListener('click',function(){
+      var to=b.getAttribute('data-set'), from=cur();
+      if(to===from)return;
+      var y=window.scrollY+90,best=null;
+      [].forEach.call(document.querySelectorAll('[data-lang="'+from+'"] section[id$="-'+from+'"]'),function(s){
+        if(s.offsetTop<=y)best=s;
+      });
+      setLang(to,true);
+      if(best){
+        var t=document.getElementById(best.id.slice(0,-3)+'-'+to);
+        if(t){window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-64,behavior:'auto'});}
+      }
+    });
+  });
+
+  /* scroll progress */
+  var bar=document.getElementById('bar');
+  function onScroll(){
+    var max=html.scrollHeight-html.clientHeight;
+    bar.style.width=(max>0?(html.scrollTop/max)*100:0)+'%';
+  }
+  document.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* per-language chrome */
+  ['ar','en'].forEach(function(l){
+    var burger=document.getElementById('burger-'+l), nav=document.getElementById('nav-'+l);
+    if(burger&&nav){
+      burger.addEventListener('click',function(){
+        var open=nav.classList.toggle('open');
+        burger.setAttribute('aria-expanded',open?'true':'false');
+      });
+      nav.addEventListener('click',function(e){
+        if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+      });
+    }
+    var cb=document.getElementById('copyBtn-'+l);
+    if(cb){
+      cb.addEventListener('click',function(){
+        var t='sabeurzekri55@gmail.com';
+        var label=cb.lastChild;
+        function done(){label.textContent=' '+(l==='ar'?'تم النسخ':'Copied');setTimeout(function(){label.textContent=' '+(l==='ar'?'نسخ البريد':'Copy email');},2000);}
+        if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,done);}
+        else{var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(ta);}
+      });
+    }
+    var yr=document.getElementById('year-'+l);
+    if(yr)yr.textContent=new Date().getFullYear();
+  });
+
+  /* active nav link for the visible language */
+  function active(){
+    var l=cur(), nav=document.getElementById('nav-'+l);
+    if(!nav)return;
+    var links=[].slice.call(nav.querySelectorAll('a[href^="#"]'));
+    var y=window.scrollY+120,best=null;
+    links.forEach(function(a){
+      var s=document.querySelector(a.getAttribute('href'));
+      if(s&&s.offsetTop<=y)best=s;
+    });
+    links.forEach(function(a){a.classList.toggle('on',best&&a.getAttribute('href')==='#'+best.id);});
+  }
+  document.addEventListener('scroll',active,{passive:true});active();
+
+  /* reveal on scroll */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{rootMargin:'0px 0px -8% 0px'});
+    document.body.classList.add('anim');
+    [].forEach.call(document.querySelectorAll('[data-lang="'+cur()+'"] .rv'),function(el){io.observe(el);});
+  }
+})();
+</script>
+</body>
+</html>
