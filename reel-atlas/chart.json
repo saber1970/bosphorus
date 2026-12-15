@@ -1,5 +1,5 @@
 {
- "checked": "Mon 14 Dec 2026",
+ "checked": "Tue 15 Dec 2026",
  "seeds": {
   "us": [
    {
@@ -96,13 +96,6 @@
     "summary": "Christopher Nolan brings Homer's foundational saga of heroes, gods and monsters to the screen as a mythic action epic shot around the globe."
    },
    {
-    "title": "Disclosure Day",
-    "artist": "Steven Spielberg",
-    "genre": "Sci-Fi & Fantasy",
-    "released": "2026-06-12",
-    "summary": "If you found out we weren't alone, if someone showed you, proved it to you, would that frighten you?"
-   },
-   {
     "title": "Spider-Man: Brand New Day",
     "artist": "Destin Daniel Cretton",
     "genre": "Action & Adventure",
@@ -110,18 +103,11 @@
     "summary": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him-and the pressure of seeing his old friends move on without him-sparks a change in..."
    },
    {
-    "title": "Coyote vs. ACME",
-    "artist": "Dave Green",
-    "genre": "Comedy",
-    "released": "2026-08-21",
-    "summary": "After decades of being blown to bits by bombs, demolished by dynamite, mangled by magnets, battered by boulders, trampled by trains, tricked by tunnels, sprung by springs, steamrolled by..."
-   },
-   {
-    "title": "Heart of the Beast",
-    "artist": "David Ayer",
-    "genre": "Action & Adventure",
-    "released": "2026-09-25",
-    "summary": "After a harrowing plane crash, Special Forces veteran James Belmont (Brad Pitt) and his loyal combat dog, Odin, are stranded deep in the unforgiving Alaskan wilderness."
+    "title": "Resident Evil",
+    "artist": "Zach Cregger",
+    "genre": "Horror",
+    "released": "2026-09-18",
+    "summary": "From the mind of visionary filmmaker Zach Cregger (Weapons, Barbarian) comes a thrilling - and terrifying - reinvention of the Resident Evil franchise."
    },
    {
     "title": "Dune",
@@ -131,11 +117,32 @@
     "summary": "A mythic and emotionally charged hero's journey, \"Dune\" tells the story of Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, who must travel to the..."
    },
    {
-    "title": "Obsession",
-    "artist": "Curry Barker",
-    "genre": "Horror",
-    "released": "2026-05-15",
-    "summary": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark,..."
+    "title": "Dune: Part Two",
+    "artist": "Denis Villeneuve",
+    "genre": "Action & Adventure",
+    "released": "2024-03-01",
+    "summary": "Dune: Part Two explores the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a warpath of revenge against the conspirators who destroyed his family."
+   },
+   {
+    "title": "Heart of the Beast",
+    "artist": "David Ayer",
+    "genre": "Action & Adventure",
+    "released": "2026-09-25",
+    "summary": "After a harrowing plane crash, Special Forces veteran James Belmont (Brad Pitt) and his loyal combat dog, Odin, are stranded deep in the unforgiving Alaskan wilderness."
+   },
+   {
+    "title": "Disclosure Day",
+    "artist": "Steven Spielberg",
+    "genre": "Sci-Fi & Fantasy",
+    "released": "2026-06-12",
+    "summary": "If you found out we weren't alone, if someone showed you, proved it to you, would that frighten you?"
+   },
+   {
+    "title": "Coyote vs. ACME",
+    "artist": "Dave Green",
+    "genre": "Comedy",
+    "released": "2026-08-21",
+    "summary": "After decades of being blown to bits by bombs, demolished by dynamite, mangled by magnets, battered by boulders, trampled by trains, tricked by tunnels, sprung by springs, steamrolled by..."
    },
    {
     "title": "Elf",
@@ -145,18 +152,11 @@
     "summary": "One Christmas Eve a long time ago, a baby crawled into Santa's bag of toys... Raised as an elf, Buddy (Will Ferrell) grows into an adult three times larger than the biggest elf--and realizes that he..."
    },
    {
-    "title": "Dune: Part Two",
-    "artist": "Denis Villeneuve",
-    "genre": "Action & Adventure",
-    "released": "2024-03-01",
-    "summary": "Dune: Part Two explores the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a warpath of revenge against the conspirators who destroyed his family."
-   },
-   {
-    "title": "Normal",
-    "artist": "Ben Wheatley",
-    "genre": "Action & Adventure",
-    "released": "2026-10-19",
-    "summary": "For Sheriff Ulysses (Bob Odenkirk), a new job in the quaint Midwestern town of Normal was meant to be a welcome respite from his marital woes and recent injuries in the line of duty."
+    "title": "Obsession",
+    "artist": "Curry Barker",
+    "genre": "Horror",
+    "released": "2026-05-15",
+    "summary": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark,..."
    },
    {
     "title": "Ghosts: The Possession of Button House",
@@ -166,11 +166,11 @@
     "summary": "The ghostly residents of Button House are adjusting to life without Alison and Mike, but when protestors disrupt the construction of the planned hotel, the ghosts need to find a way to reach their..."
    },
    {
-    "title": "Clayface",
-    "artist": "James Watkins",
-    "genre": "Horror",
-    "released": "2026-10-23",
-    "summary": "\"Clayface\" unravels one man's horrifying descent from rising Hollywood star to revenge-filled monster in a story that explores the loss of one's identity and humanity, corrosive love, and the dark..."
+    "title": "Pressure",
+    "artist": "Anthony Maras",
+    "genre": "Drama",
+    "released": "2026-09-09",
+    "summary": "In the 72 hours before D-Day, and with the fate of the free world hanging in the balance, General Dwight D."
    }
   ],
   "ca": [
@@ -238,18 +238,18 @@
     "summary": "\"Clayface\" unravels one man's horrifying descent from rising Hollywood star to revenge-filled monster in a story that explores the loss of one's identity and humanity, corrosive love, and the dark..."
    },
    {
+    "title": "How the Grinch Stole Christmas: The Ultimate Edition",
+    "artist": "Charles M. Jones",
+    "genre": "Holiday",
+    "released": "2021-09-21",
+    "summary": "Dr. Seuss' timeless classic comes to life in a shiny all-new Ultimate Edition of How the Grinch Stole Christmas, now with 2 newly remastered Grinch Specials: The Grinch Grinches the Cat in the Hat..."
+   },
+   {
     "title": "Home Alone",
     "artist": "Chris Columbus",
     "genre": "Comedy",
     "released": "1990-11-16",
     "summary": "Eight-year-old Kevin McCallister (Macaulay Culkin) has become the man of the house, overnight!"
-   },
-   {
-    "title": "The Invite",
-    "artist": "Olivia Wilde",
-    "genre": "Comedy",
-    "released": "2026-07-03",
-    "summary": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places."
    },
    {
     "title": "Coyote vs. Acme",
@@ -275,13 +275,6 @@
     "summary": "Christopher Nolan brings Homer's foundational saga of heroes, gods and monsters to the screen as a mythic action epic shot around the globe."
    },
    {
-    "title": "Heart of the Beast",
-    "artist": "David Ayer",
-    "genre": "Action & Adventure",
-    "released": "2026-09-25",
-    "summary": "After a harrowing plane crash, Special Forces veteran James Belmont (Brad Pitt) and his loyal combat dog, Odin, are stranded deep in the unforgiving Alaskan wilderness."
-   },
-   {
     "title": "Dune: Part Two",
     "artist": "Denis Villeneuve",
     "genre": "Action & Adventure",
@@ -289,18 +282,18 @@
     "summary": "Dune: Part Two explores the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a warpath of revenge against the conspirators who destroyed his family."
    },
    {
+    "title": "Heart of the Beast",
+    "artist": "David Ayer",
+    "genre": "Action & Adventure",
+    "released": "2026-09-25",
+    "summary": "After a harrowing plane crash, Special Forces veteran James Belmont (Brad Pitt) and his loyal combat dog, Odin, are stranded deep in the unforgiving Alaskan wilderness."
+   },
+   {
     "title": "Wicker",
     "artist": "Alex Huston Fischer & Eleanor Wilson",
     "genre": "Drama",
     "released": "2026-11-05",
     "summary": "An audacious comedic fable about sex, marriage, and the absurdities of social convention, WICKER tells the wholly original love story of an ostracized Fisherwoman (Olivia Colman) who commissions a..."
-   },
-   {
-    "title": "PAW Patrol: The Dino Movie",
-    "artist": "Cal Brunker",
-    "genre": "Kids & Family",
-    "released": "2026-07-23",
-    "summary": "After their ship gets caught in a mysterious storm, the PAW Patrol pups crash land on an uncharted tropical island filled with dinosaurs."
    },
    {
     "title": "Dune",
@@ -317,6 +310,13 @@
     "summary": "A former soldier is thrown into a race against time as a medical delivery makes him the target of a ruthless cartel."
    },
    {
+    "title": "PAW Patrol: The Dino Movie",
+    "artist": "Cal Brunker",
+    "genre": "Kids & Family",
+    "released": "2026-07-23",
+    "summary": "After their ship gets caught in a mysterious storm, the PAW Patrol pups crash land on an uncharted tropical island filled with dinosaurs."
+   },
+   {
     "title": "Sense and Sensibility",
     "artist": "Georgia Oakley",
     "genre": "Drama",
@@ -331,18 +331,18 @@
     "summary": "Set in 1993, legendary fighters Ryu (Andrew Koji) and Ken Masters (Noah Centineo) reunite after years apart when the mysterious Chun-Li (Callina Liang) recruits them for the next World Warrior..."
    },
    {
-    "title": "Clayface",
-    "artist": "James Watkins",
-    "genre": "Horror",
-    "released": "2026-10-22",
-    "summary": "\"Clayface\" unravels one man's horrifying descent from rising Hollywood star to revenge-filled monster in a story that explores the loss of one's identity and humanity, corrosive love, and the dark..."
-   },
-   {
     "title": "Home Alone",
     "artist": "Chris Columbus",
     "genre": "Comedy",
     "released": "1990-11-16",
     "summary": "Eight-year-old Kevin McCallister (Macaulay Culkin) has become the man of the house, overnight!"
+   },
+   {
+    "title": "Wildwood",
+    "artist": "Travis Knight",
+    "genre": "Action & Adventure",
+    "released": "2026-10-22",
+    "summary": "From the hands that made Coraline, Oscar®-nominated and BAFTA®-winning LAIKA presents Wildwood."
    }
   ],
   "in": [
@@ -375,6 +375,20 @@
     "summary": "Ghostwriting for Verity Crawford, writer Lowen Ashleigh discovers a chilling autobiography and disturbing confessions that blur fiction and reality."
    },
    {
+    "title": "Dune",
+    "artist": "Denis Villeneuve",
+    "genre": "Sci-Fi & Fantasy",
+    "released": "2021-09-15",
+    "summary": "A mythic and emotionally charged hero's journey, \"Dune\" tells the story of Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, who must travel to the..."
+   },
+   {
+    "title": "Resident Evil",
+    "artist": "Zach Cregger",
+    "genre": "Horror",
+    "released": "2026-09-18",
+    "summary": "From the mind of visionary filmmaker Zach Cregger (Weapons, Barbarian) comes a thrilling - and terrifying - reinvention of the Resident Evil franchise."
+   },
+   {
     "title": "Spider-Man: Brand New Day",
     "artist": "Destin Daniel Cretton",
     "genre": "Action & Adventure",
@@ -389,18 +403,11 @@
     "summary": "\"Clayface\" unravels one man's horrifying descent from rising Hollywood star to revenge-filled monster in a story that explores the loss of one's identity and humanity, corrosive love, and the dark..."
    },
    {
-    "title": "Resident Evil",
-    "artist": "Zach Cregger",
-    "genre": "Horror",
-    "released": "2026-09-18",
-    "summary": "From the mind of visionary filmmaker Zach Cregger (Weapons, Barbarian) comes a thrilling - and terrifying - reinvention of the Resident Evil franchise."
-   },
-   {
-    "title": "Dune",
-    "artist": "Denis Villeneuve",
-    "genre": "Sci-Fi & Fantasy",
-    "released": "2021-09-15",
-    "summary": "A mythic and emotionally charged hero's journey, \"Dune\" tells the story of Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, who must travel to the..."
+    "title": "The End of Oak Street",
+    "artist": "David Robert Mitchell",
+    "genre": "Thriller",
+    "released": "2026-08-14",
+    "summary": "When a cosmic anomaly shatters suburbia, one family is thrust into a high-stakes, reality-bending adventure where time collapses, chaos moves in next door, and survival depends on sticking together."
    },
    {
     "title": "Street Fighter",
@@ -410,11 +417,11 @@
     "summary": "Set in 1993, legendary fighters Ryu (Andrew Koji) and Ken Masters (Noah Centineo) reunite after years apart when the mysterious Chun-Li (Callina Liang) recruits them for the next World Warrior..."
    },
    {
-    "title": "The End of Oak Street",
-    "artist": "David Robert Mitchell",
+    "title": "John Wick",
+    "artist": "Chad Stahelski",
     "genre": "Thriller",
-    "released": "2026-08-14",
-    "summary": "When a cosmic anomaly shatters suburbia, one family is thrust into a high-stakes, reality-bending adventure where time collapses, chaos moves in next door, and survival depends on sticking together."
+    "released": "2014-10-14",
+    "summary": "Legendary assassin John Wick (Keanu Reeves) retired from his violent career after marrying the love of his life. Her sudden death leaves John in deep mourning."
    },
    {
     "title": "The Social Reckoning",
@@ -422,13 +429,6 @@
     "genre": "Drama",
     "released": "2026-10-09",
     "summary": "Inspired by true events and the whistleblower who started the social media reckoning we're seeing play out today, this Aaron Sorkin original screenplay is a companion piece to the hit film The Social..."
-   },
-   {
-    "title": "Eternal Sunshine of the Spotless Mind",
-    "artist": "Michel Gondry",
-    "genre": "Comedy",
-    "released": "2004-09-28",
-    "summary": "Joel (comic superstar Jim Carrey) is stunned to discover that his girlfriend Clementine (Oscar® -nominee Kate Winslet) has had her memories of their tumultuous relationship erased."
    }
   ],
   "ae": [
@@ -454,13 +454,6 @@
     "summary": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him-and the pressure of seeing his old friends move on without him-sparks a change in..."
    },
    {
-    "title": "Home Alone 2: Lost in New York",
-    "artist": "Chris Columbus",
-    "genre": "Comedy",
-    "released": "1992-12-11",
-    "summary": "Kevin McCallister (Macaulay Culkin) is back! But this time he's in New York City with enough cash and credit cards to turn the Big Apple into his own playground! But Kevin won't be alone for long."
-   },
-   {
     "title": "Verity",
     "artist": "Michael Showalter",
     "genre": "Thriller",
@@ -468,11 +461,25 @@
     "summary": "Ghostwriting for Verity Crawford, writer Lowen Ashleigh discovers a chilling autobiography and disturbing confessions that blur fiction and reality."
    },
    {
+    "title": "Home Alone 2: Lost in New York",
+    "artist": "Chris Columbus",
+    "genre": "Comedy",
+    "released": "1992-12-11",
+    "summary": "Kevin McCallister (Macaulay Culkin) is back! But this time he's in New York City with enough cash and credit cards to turn the Big Apple into his own playground! But Kevin won't be alone for long."
+   },
+   {
     "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
     "artist": "Francis Lawrence",
     "genre": "Action & Adventure",
     "released": "2023-11-17",
     "summary": "The story of Coriolanus Snow, years before he would become the tyrannical President of Panem."
+   },
+   {
+    "title": "Dune: Part Two",
+    "artist": "Denis Villeneuve",
+    "genre": "Action & Adventure",
+    "released": "2024-02-29",
+    "summary": "تنسج Dune: Part Two خيوط الرحلة الأسطورية التي ينطلق فيها بول أتريدس ويتحد مع تشاني والفريمن في طريقه نحو حرب انتقامية ضد المتآمرين الذي دمروا أسرته."
    },
    {
     "title": "Dune",
@@ -489,13 +496,6 @@
     "summary": "After a harrowing plane crash, Special Forces veteran James Belmont (Brad Pitt) and his loyal combat dog, Odin, are stranded deep in the unforgiving Alaskan wilderness."
    },
    {
-    "title": "Dune: Part Two",
-    "artist": "Denis Villeneuve",
-    "genre": "Action & Adventure",
-    "released": "2024-02-29",
-    "summary": "تنسج Dune: Part Two خيوط الرحلة الأسطورية التي ينطلق فيها بول أتريدس ويتحد مع تشاني والفريمن في طريقه نحو حرب انتقامية ضد المتآمرين الذي دمروا أسرته."
-   },
-   {
     "title": "Resident Evil",
     "artist": "Zach Cregger",
     "genre": "Horror",
@@ -503,11 +503,11 @@
     "summary": "From the mind of visionary filmmaker Zach Cregger (Weapons, Barbarian) comes a thrilling - and terrifying - reinvention of the Resident Evil franchise."
    },
    {
-    "title": "Obsession",
-    "artist": "Curry Barker",
-    "genre": "Horror",
-    "released": "2026-05-15",
-    "summary": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark,..."
+    "title": "The Hunger Games: Mockingjay - Part 1",
+    "artist": "Francis Lawrence",
+    "genre": "Action & Adventure",
+    "released": "2014-11-21",
+    "summary": "Katniss Everdeen (Jennifer Lawrence), is rescued by the rebels and brought to District 13 after she shatters the Hunger Games forever."
    },
    {
     "title": "The Hunger Games",
@@ -533,11 +533,11 @@
     "summary": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him-and the pressure of seeing his old friends move on without him-sparks a change in..."
    },
    {
-    "title": "Resident Evil",
-    "artist": "Zach Cregger",
-    "genre": "Horror",
-    "released": "2026-09-17",
-    "summary": "From the mind of visionary filmmaker Zach Cregger (Weapons, Barbarian) comes a thrilling - and terrifying - reinvention of the Resident Evil franchise."
+    "title": "Home Alone",
+    "artist": "Chris Columbus",
+    "genre": "Comedy",
+    "released": "1990-11-16",
+    "summary": "Eight-year-old Kevin McCallister (Macaulay Culkin) has become the man of the house, overnight!"
    },
    {
     "title": "Heart of the Beast",
@@ -547,6 +547,13 @@
     "summary": "After a harrowing plane crash, Special Forces veteran James Belmont (Brad Pitt) and his loyal combat dog, Odin, are stranded deep in the unforgiving Alaskan wilderness."
    },
    {
+    "title": "Resident Evil",
+    "artist": "Zach Cregger",
+    "genre": "Horror",
+    "released": "2026-09-17",
+    "summary": "From the mind of visionary filmmaker Zach Cregger (Weapons, Barbarian) comes a thrilling - and terrifying - reinvention of the Resident Evil franchise."
+   },
+   {
     "title": "Verity",
     "artist": "Michael Showalter",
     "genre": "Thriller",
@@ -554,11 +561,11 @@
     "summary": "Ghostwriting for Verity Crawford, writer Lowen Ashleigh discovers a chilling autobiography and disturbing confessions that blur fiction and reality."
    },
    {
-    "title": "Home Alone",
-    "artist": "Chris Columbus",
-    "genre": "Comedy",
-    "released": "1990-11-16",
-    "summary": "Eight-year-old Kevin McCallister (Macaulay Culkin) has become the man of the house, overnight!"
+    "title": "Obsession",
+    "artist": "Curry Barker",
+    "genre": "Horror",
+    "released": "2026-05-15",
+    "summary": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark,..."
    },
    {
     "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
@@ -575,20 +582,6 @@
     "summary": "Based on the best-selling books by Suzanne Collins, The Hunger Games is the first film in the franchise."
    },
    {
-    "title": "Home Alone 2: Lost in New York",
-    "artist": "Chris Columbus",
-    "genre": "Comedy",
-    "released": "1992-12-11",
-    "summary": "Kevin McCallister (Macaulay Culkin) is back! But this time he's in New York City with enough cash and credit cards to turn the Big Apple into his own playground! But Kevin won't be alone for long."
-   },
-   {
-    "title": "Obsession",
-    "artist": "Curry Barker",
-    "genre": "Horror",
-    "released": "2026-05-15",
-    "summary": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark,..."
-   },
-   {
     "title": "Mutiny",
     "artist": "Jean-François Richet",
     "genre": "Action & Adventure",
@@ -596,11 +589,18 @@
     "summary": "From the director of Plane comes a high-octane action thriller starring Jason Statham. After witnessing his billionaire boss's murder and being framed for the crime, former Royal Marine Cole Reed..."
    },
    {
-    "title": "Titanic",
-    "artist": "James Cameron",
-    "genre": "Drama",
-    "released": "2023-02-09",
-    "summary": "The lives of the passengers aboard the doomed luxury liner Titanic are seen before and during its slow descent into the Atlantic."
+    "title": "The Hunger Games: Catching Fire",
+    "artist": "Francis Lawrence",
+    "genre": "Action & Adventure",
+    "released": "2013-11-22",
+    "summary": "Academy Award® winner Jennifer Lawrence returns as Katniss Everdeen in this thrilling second adventure from THE HUNGER GAMES saga."
+   },
+   {
+    "title": "The Hunger Games: Mockingjay - Part 1",
+    "artist": "Francis Lawrence",
+    "genre": "Action & Adventure",
+    "released": "2014-11-21",
+    "summary": "Katniss Everdeen (Jennifer Lawrence), is rescued by the rebels and brought to District 13 after she shatters the Hunger Games forever."
    }
   ],
   "eg": [
@@ -640,39 +640,11 @@
     "summary": "After a harrowing plane crash, Special Forces veteran James Belmont (Brad Pitt) and his loyal combat dog, Odin, are stranded deep in the unforgiving Alaskan wilderness."
    },
    {
-    "title": "Street Fighter",
-    "artist": "Kitao Sakurai",
-    "genre": "Action & Adventure",
-    "released": "2026-10-16",
-    "summary": "Set in 1993, legendary fighters Ryu (Andrew Koji) and Ken Masters (Noah Centineo) reunite after years apart when the mysterious Chun-Li (Callina Liang) recruits them for the next World Warrior..."
-   },
-   {
     "title": "Home Alone",
     "artist": "Chris Columbus",
     "genre": "Comedy",
     "released": "1990-11-16",
     "summary": "Eight-year-old Kevin McCallister (Macaulay Culkin) has become the man of the house, overnight!"
-   },
-   {
-    "title": "Avengers: Endgame",
-    "artist": "Anthony Russo & Joe Russo",
-    "genre": "Action & Adventure",
-    "released": "2019-04-25",
-    "summary": "The fourth installment in the Avengers saga is the culmination of 22 interconnected Marvel films and the climax of an epic journey."
-   },
-   {
-    "title": "Resident Evil",
-    "artist": "Zach Cregger",
-    "genre": "Horror",
-    "released": "2026-09-17",
-    "summary": "From the mind of visionary filmmaker Zach Cregger (Weapons, Barbarian) comes a thrilling - and terrifying - reinvention of the Resident Evil franchise."
-   },
-   {
-    "title": "The Housemaid",
-    "artist": "Paul Feig",
-    "genre": "Thriller",
-    "released": "2026-02-06",
-    "summary": "From director Paul Feig, The Housemaid is a wildly entertaining thriller that plunges audiences into a twisted world where perfection is an illusion, and nothing is as it seems."
    },
    {
     "title": "Dune: Part Two",
@@ -682,14 +654,49 @@
     "summary": "Dune: Part Two explores the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a warpath of revenge against the conspirators who destroyed his family."
    },
    {
-    "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-    "artist": "Francis Lawrence",
+    "title": "Whalefall",
+    "artist": "Brian Duffield",
+    "genre": "Thriller",
+    "released": "2026-10-14",
+    "summary": "Following the death of his father (Josh Brolin), Jay Gardiner (Austin Abrams) goes diving off the central Coast of California in search of his father's remains, but is swallowed by a massive sperm..."
+   },
+   {
+    "title": "Resident Evil",
+    "artist": "Zach Cregger",
+    "genre": "Horror",
+    "released": "2026-09-17",
+    "summary": "From the mind of visionary filmmaker Zach Cregger (Weapons, Barbarian) comes a thrilling - and terrifying - reinvention of the Resident Evil franchise."
+   },
+   {
+    "title": "Street Fighter",
+    "artist": "Kitao Sakurai",
     "genre": "Action & Adventure",
-    "released": "2023-11-17",
-    "summary": "The story of Coriolanus Snow, years before he would become the tyrannical President of Panem."
+    "released": "2026-10-16",
+    "summary": "Set in 1993, legendary fighters Ryu (Andrew Koji) and Ken Masters (Noah Centineo) reunite after years apart when the mysterious Chun-Li (Callina Liang) recruits them for the next World Warrior..."
+   },
+   {
+    "title": "Obsession",
+    "artist": "Curry Barker",
+    "genre": "Horror",
+    "released": "2026-05-15",
+    "summary": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark,..."
+   },
+   {
+    "title": "Avengers: Endgame",
+    "artist": "Anthony Russo & Joe Russo",
+    "genre": "Action & Adventure",
+    "released": "2019-04-25",
+    "summary": "The fourth installment in the Avengers saga is the culmination of 22 interconnected Marvel films and the climax of an epic journey."
    }
   ],
   "de": [
+   {
+    "title": "Die Unfassbaren 3: Now you see me",
+    "artist": "Ruben Fleischer",
+    "genre": "Thriller",
+    "released": "2025-11-13",
+    "summary": "Die trickreichen Profi-Illusionisten kehren mit einem grandiosen neuen Stunt zurück! Action-Spezialist Ruben Fleischer („Uncharted\", „Venom\") inszeniert das Ensemble rund um Jesse Eisenberg („The..."
+   },
    {
     "title": "Das Kanu des Manitu",
     "artist": "Michael Bully Herbig",
@@ -705,11 +712,11 @@
     "summary": "Wenn Sie herausfänden, dass wir nicht allein sind, wenn jemand es Ihnen zeigen, es sogar beweisen würde, hätten Sie dann Angst?"
    },
    {
-    "title": "Die Unfassbaren 3: Now you see me",
-    "artist": "Ruben Fleischer",
-    "genre": "Thriller",
-    "released": "2025-11-13",
-    "summary": "Die trickreichen Profi-Illusionisten kehren mit einem grandiosen neuen Stunt zurück! Action-Spezialist Ruben Fleischer („Uncharted\", „Venom\") inszeniert das Ensemble rund um Jesse Eisenberg („The..."
+    "title": "Steckerfischfiasko",
+    "artist": "Ed Herzog",
+    "genre": "Komödien",
+    "released": "2026-08-13",
+    "summary": "Eberhofer im Neubau, Birkenberger im Saustall und Susi (fast) im Bürgermeisteramt - und als wäre das Chaos in Niederkaltenkirchen nicht schon perfekt, geht auch noch die Oma auf Kur!"
    },
    {
     "title": "Mutiny",
@@ -719,13 +726,6 @@
     "summary": "Als sein milliardenschwerer Boss vor seinen Augen einem Mordkomplott zum Opfer fällt, wird Cole Reed (Jason Statham) für das Verbrechen verantwortlich gemacht."
    },
    {
-    "title": "Nürnberg",
-    "artist": "Unknown",
-    "genre": "Drama",
-    "released": "2026-05-07",
-    "summary": "Nürnberg, 1945. In den Ruinen einer vom Krieg gezeichneten Stadt erhält der amerikanische Militärpsychiater Dr. Douglas M."
-   },
-   {
     "title": "Die Odyssee",
     "artist": "Christopher Nolan",
     "genre": "Action",
@@ -733,11 +733,25 @@
     "summary": "Christopher Nolan bringt Homers klassischen Epos über Helden, Götter und Monster als mythische Action-Saga auf die Leinwand, die an vielen Orten der Welt gedreht wurde."
    },
    {
-    "title": "Eiserne Wildnis: Heart Of The Beast",
-    "artist": "David Ayer",
-    "genre": "Action",
-    "released": "2026-09-25",
-    "summary": "Nach einem schrecklichen Flugzeugabsturz sind der ehemalige Soldat der Spezialeinheiten James Belmont (Brad Pitt) und sein treuer Kampfhund Odin mitten in der gnadenlosen Wildnis Alaskas gestrandet."
+    "title": "Nürnberg",
+    "artist": "Unknown",
+    "genre": "Drama",
+    "released": "2026-05-07",
+    "summary": "Nürnberg, 1945. In den Ruinen einer vom Krieg gezeichneten Stadt erhält der amerikanische Militärpsychiater Dr. Douglas M."
+   },
+   {
+    "title": "The Holdovers",
+    "artist": "Alexander Payne",
+    "genre": "Independent-Filme",
+    "released": "2023-11-10",
+    "summary": "Im Elite-Internat Barton Academy betreut der unbeliebte Lehrer Mr Hunham (Paul Giamatti) die unglücklichen Schüler, die nicht wissen, wo sie die Feiertage verbringen sollen."
+   },
+   {
+    "title": "Other Mommy",
+    "artist": "Rob Savage",
+    "genre": "Horror",
+    "released": "2026-10-09",
+    "summary": "Oscar®-Preisträgerin Jessica Chastain spielt in diesem furchterregenden Film, einem Trip in die immer dunkler werdende Welt des kleinen Mädchens Bela, das zu Hause eine verstörende Beziehung mit..."
    },
    {
     "title": "Die Tribute von Panem - The Hunger Games",
@@ -747,13 +761,6 @@
     "summary": "Nordamerika existiert nicht mehr. Kriege und Naturkatastrophen haben das Land zerstört. Aus den Trümmern ist Panem entstanden, geführt von einer unerbittlichen Regierung."
    },
    {
-    "title": "Resident Evil",
-    "artist": "Zach Cregger",
-    "genre": "Horror",
-    "released": "2026-09-17",
-    "summary": "Der Kurierfahrer Bryan nimmt einen scheinbar harmlosen Auftrag an: die Lieferung eines biomedizinischen Pakets. Was wie ein gewöhnlicher Arbeitstag beginnt, wird zur Hölle auf Erden."
-   },
-   {
     "title": "Die Tribute von Panem - Catching Fire",
     "artist": "Francis Lawrence",
     "genre": "Science-Fiction und Fantasy",
@@ -761,18 +768,11 @@
     "summary": "Katniss und Peeta haben die Hungerspiele überlebt. Doch viel mehr: Sie haben dem mächtigen Kapitol die Stirn geboten."
    },
    {
-    "title": "Kevin - Allein zu Haus",
-    "artist": "Chris Columbus",
-    "genre": "Komödien",
-    "released": "1990-11-16",
-    "summary": "Chaotische Weihnachten bei den McCallisters: Morgen geht's auf die Reise nach Paris. Kein Wunder also, dass Nesthäkchen Kevin in der allgemeinen Hektik jedem im Weg ist."
-   },
-   {
-    "title": "Die Tribute von Panem - Mockingjay Teil 1",
-    "artist": "Francis Lawrence",
-    "genre": "Science-Fiction und Fantasy",
-    "released": "2014-11-20",
-    "summary": "Nach der Flucht aus dem Kapitol hat Katniss Zuflucht im unterirdischen und vermeintlich zerstörten Distrikt 13 gefunden."
+    "title": "Eiserne Wildnis: Heart Of The Beast",
+    "artist": "David Ayer",
+    "genre": "Action",
+    "released": "2026-09-25",
+    "summary": "Nach einem schrecklichen Flugzeugabsturz sind der ehemalige Soldat der Spezialeinheiten James Belmont (Brad Pitt) und sein treuer Kampfhund Odin mitten in der gnadenlosen Wildnis Alaskas gestrandet."
    }
   ],
   "fr": [
@@ -791,18 +791,18 @@
     "summary": "Dune, deuxième partie explore le voyage mythique de Paul Atreides qui s'allie à Chani et aux Fremen dans sa quête de vengeance envers les conspirateurs qui ont anéanti sa famille."
    },
    {
-    "title": "L'Odyssée",
-    "artist": "Christopher Nolan",
-    "genre": "Action et aventure",
-    "released": "2026-07-17",
-    "summary": "Dans cette œuvre épique et mythique filmée aux quatre coins du monde, Christopher Nolan donne vie aux héros, aux dieux et aux monstres d'une saga incontournable."
-   },
-   {
     "title": "Tombé du ciel",
     "artist": "Mohamed Hamidi",
     "genre": "Comédie",
     "released": "2026-08-12",
     "summary": "Ilyes mène une vie joyeuse dans la banlieue de Roubaix. Seul problème : le bac. Après avoir échoué deux fois, c'est sa dernière chance de l'avoir et de rendre enfin fier ses parents."
+   },
+   {
+    "title": "L'Odyssée",
+    "artist": "Christopher Nolan",
+    "genre": "Action et aventure",
+    "released": "2026-07-17",
+    "summary": "Dans cette œuvre épique et mythique filmée aux quatre coins du monde, Christopher Nolan donne vie aux héros, aux dieux et aux monstres d'une saga incontournable."
    },
    {
     "title": "Dune",
@@ -826,6 +826,13 @@
     "summary": "Juin 1940. La France s'effondre et signe l'armistice. Au milieu du chaos, un homme refuse de céder."
    },
    {
+    "title": "L'abandon",
+    "artist": "Vincent Garenq",
+    "genre": "Drame",
+    "released": "2026-05-13",
+    "summary": "Tout le monde connaît le nom de Samuel Paty, mais peu de gens connaissent réellement son histoire."
+   },
+   {
     "title": "De la Comédie-française",
     "artist": "Unknown",
     "genre": "Comédie",
@@ -840,13 +847,6 @@
     "summary": "Juin 1940. La France s'effondre et signe l'armistice. Au milieu du chaos, un homme refuse de céder."
    },
    {
-    "title": "L'abandon",
-    "artist": "Vincent Garenq",
-    "genre": "Drame",
-    "released": "2026-05-13",
-    "summary": "Tout le monde connaît le nom de Samuel Paty, mais peu de gens connaissent réellement son histoire."
-   },
-   {
     "title": "Les maîtres de l'univers",
     "artist": "Travis Knight",
     "genre": "Action et aventure",
@@ -854,11 +854,11 @@
     "summary": "Après avoir recherché l'Épée du Pouvoir, le prince Adam retourne sur Eternia pour affronter Skeletor et embrasser son destin en tant que Musclor."
    },
    {
-    "title": "PAW Patrol : Le film - Mission Dino",
-    "artist": "Cal Brunker",
-    "genre": "Enfants et famille",
-    "released": "2026-07-23",
-    "summary": "L'aventure la plus épique de la Pat'Patrouille commence lorsque les chiots atterrissent sur une mystérieuse île aux dinosaures !"
+    "title": "Les gendarmes",
+    "artist": "François Prévôt-Leygonie & Stéphan Archinard",
+    "genre": "Comédie",
+    "released": "2026-08-05",
+    "summary": "Toute la brigade de gendarmerie de Charnay-Lès-Mâcon se prépare à l'annuelle Grande Fête des Jardins."
    }
   ]
  },
@@ -938,11 +938,6 @@
    "title": "Elf (2003) Official Trailer",
    "channel": "MovieStation"
   },
-  "normal": {
-   "id": "5OndK0w1lYY",
-   "title": "Normal - Official Trailer | Bob Odenkirk, Henry Winkler, Lena Headey | Now in Theaters",
-   "channel": "Magnolia Pictures & Magnet Releasing"
-  },
   "ghosts the possession of button house": {
    "id": "iLKGXt5JHKk",
    "title": "Ghosts: The Possession of Button House - Official Trailer",
@@ -952,11 +947,6 @@
    "id": "jEDaVHmw7r4",
    "title": "Home Alone (1990) Trailer #1 | Movieclips Classic Trailers",
    "channel": "Rotten Tomatoes Classic Trailers"
-  },
-  "the invite": {
-   "id": "OJ19I9q_hOQ",
-   "title": "The Invite | Official Trailer HD | A24",
-   "channel": "A24"
   },
   "wicker": {
    "id": "fg4oXsFcdiI",
@@ -993,11 +983,6 @@
    "title": "THE SOCIAL RECKONING - New Trailer (4K)",
    "channel": "Sony Pictures Entertainment"
   },
-  "eternal sunshine of the spotless mind": {
-   "id": "07-QBnEkgXU",
-   "title": "Eternal Sunshine of the Spotless Mind Official Trailer #1 - Jim Carrey, Kate Winslet Movie (2004) HD",
-   "channel": "Rotten Tomatoes Classic Trailers"
-  },
   "home alone 2 lost in new york": {
    "id": "ZD1D3w0RA60",
    "title": "Home Alone 2: Lost in New York [Official Trailer]",
@@ -1018,20 +1003,10 @@
    "title": "Mutiny (2026) Official Trailer - Jason Statham",
    "channel": "Lionsgate Movies"
   },
-  "titanic": {
-   "id": "I7c1etV7D7g",
-   "title": "Titanic 25th Anniversary | Official Trailer",
-   "channel": "20th Century Studios"
-  },
   "avengers endgame": {
    "id": "TcMBFSGVi1c",
    "title": "Marvel Studios' Avengers: Endgame - Official Trailer",
    "channel": "Marvel Entertainment"
-  },
-  "the housemaid": {
-   "id": "48CtX6OgU3s",
-   "title": "The Housemaid (2025) Official Trailer - Sydney Sweeney, Amanda Seyfried, Brandon Sklenar",
-   "channel": "Lionsgate Movies"
   },
   "das kanu des manitu": {
    "id": "2ZFu6HiZKWY",
@@ -1058,11 +1033,6 @@
    "title": "DIE TRIBUTE VON PANEM - CATCHING FIRE / Trailer 3 HD / Deutsch / Ab 21.11. im Kino!",
    "channel": "STUDIOCANAL Germany"
   },
-  "kevin allein zu haus": {
-   "id": "wBipI8wJ1V8",
-   "title": "Kevin - Allein zu Haus - Trailer Deutsch HD",
-   "channel": "Moviedinho"
-  },
   "de la com die fran aise": {
    "id": "vYSoVcuFxNg",
    "title": "La Comédie-Française / De la Comédie-Française (2026) - Trailer (English Subs)",
@@ -1072,6 +1042,46 @@
    "id": "6vt57ewPj8o",
    "title": "Dune: Part Two / Dune: Deuxième Partie (2024) trailer 2 in French /bande-annonce en français VF [4K]",
    "channel": "The Games Nexus"
+  },
+  "pressure": {
+   "id": "zdM4tdLQBg0",
+   "title": "PRESSURE - Official Trailer [HD] - Only In Theaters May 29",
+   "channel": "Focus Features"
+  },
+  "john wick": {
+   "id": "C0BMx-qxsP4",
+   "title": "John Wick Official Trailer #1 (2014) - Keanu Reeves, Willem Dafoe Movie HD",
+   "channel": "Rotten Tomatoes Trailers"
+  },
+  "the hunger games mockingjay part 1": {
+   "id": "3PkkHsuMrho",
+   "title": "The Hunger Games: Mockingjay - Part 1 Official Trailer #1 (2014) - THG Movie HD",
+   "channel": "Rotten Tomatoes Trailers"
+  },
+  "the hunger games catching fire": {
+   "id": "MkvUNfySGQU",
+   "title": "The Hunger Games: Catching Fire - Official Trailer",
+   "channel": "The Hunger Games"
+  },
+  "whalefall": {
+   "id": "Dw-5ZGapGTQ",
+   "title": "Whalefall | Official Trailer | In Theaters October 16",
+   "channel": "20th Century Studios"
+  },
+  "disclosure day der tag der wahrheit": {
+   "id": "LrYQ5PjIihc",
+   "title": "DISCLOSURE DAY - DER TAG DER WAHRHEIT | Offizieller Trailer | Ed (Universal Pictures)",
+   "channel": "Universal Pictures Switzerland"
+  },
+  "the holdovers": {
+   "id": "AhKLpJmHhIg",
+   "title": "THE HOLDOVERS - Official Trailer [HD] - In Select Theaters October 27, Everywhere November 10",
+   "channel": "Focus Features"
+  },
+  "other mommy": {
+   "id": "bEpTgowZ1dI",
+   "title": "Other Mommy | Official Trailer",
+   "channel": "Universal Pictures"
   }
  }
 }
