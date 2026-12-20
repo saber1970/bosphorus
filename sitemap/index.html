@@ -158,7 +158,21 @@ form.contact .hint{font-size:13.5px;color:var(--muted);margin-top:12px}
   .shero .photo img{height:230px}
 }
 </style>
-</head>
+<style>
+.sitemap-intro{margin:-6px 0 24px;color:var(--muted);font-size:15.5px}
+.sitemap-cols{display:grid;grid-template-columns:minmax(240px,1fr) minmax(280px,1.35fr);gap:38px;align-items:start}
+.sitemap-cols h3{font-size:20px;margin:0 0 8px;color:var(--plum)}
+.sitemap-cols ul{list-style:none;margin:0;padding:0}
+.sitemap-cols li{display:flex;justify-content:space-between;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.sitemap-cols li:last-child{border-bottom:none}
+.sitemap-cols li a{font-weight:700;color:var(--red-d)}
+.sitemap-cols li a:hover{color:var(--plum)}
+.sitemap-cols .yr{color:#7a3a12;font-size:14px;white-space:nowrap}
+@media(max-width:760px){
+  .sitemap-cols{grid-template-columns:1fr;gap:26px}
+  .sitemap-cols li{font-size:15.5px;padding:11px 0}
+}
+</style></head>
 <body>
 <header class="site">
   <div class="wrap bar">
@@ -178,13 +192,18 @@ form.contact .hint{font-size:13.5px;color:var(--muted);margin-top:12px}
 <div class="wrap">
   <div class="crumbs"><a href="/bosphorus/">الرئيسية</a> / خريطة الموقع</div>
   <section class="block">
-    <div class="sec-head"><h2>خريطة الموقع</h2><p>21 صفحة</p></div>
+    <div class="sec-head"><h2>خريطة الموقع</h2></div>
     <div class="rule"></div>
-    <div class="prose">
-      <h3>صفحات الموقع</h3>
-      <ul class="sitemap-list"><li><a href="/bosphorus/">الرئيسية</a></li><li><a href="/bosphorus/series/">كل المسلسلات</a></li><li><a href="/bosphorus/about/">عن الموقع</a></li><li><a href="/bosphorus/privacy/">سياسة الخصوصية</a></li><li><a href="/bosphorus/copyright/">حقوق النشر والإبلاغ</a></li><li><a href="/bosphorus/contact/">اتصل بنا</a></li></ul>
-      <h3>صفحات المسلسلات</h3>
-      <ul class="sitemap-list"><li><a href="/bosphorus/series/sanawat-al-dayaa/">سنوات الضياع</a> <span style="color:#7a3a12">— 2005 – 2006</span></li><li><a href="/bosphorus/series/noor/">نور</a> <span style="color:#7a3a12">— 2005 – 2007</span></li><li><a href="/bosphorus/series/wadi-al-dhiab/">وادي الذئاب</a> <span style="color:#7a3a12">— 2003 – 2005</span></li><li><a href="/bosphorus/series/hareem-al-sultan/">حريم السلطان</a> <span style="color:#7a3a12">— 2011 – 2014</span></li><li><a href="/bosphorus/series/al-ishq-al-mamnou/">العشق الممنوع</a> <span style="color:#7a3a12">— 2008 – 2010</span></li><li><a href="/bosphorus/series/ezel/">أزل</a> <span style="color:#7a3a12">— 2009 – 2011</span></li><li><a href="/bosphorus/series/ala-marr-al-zaman/">على مر الزمان</a> <span style="color:#7a3a12">— 2010 – 2013</span></li><li><a href="/bosphorus/series/fatmagul/">ما ذنب فاطمة جول؟</a> <span style="color:#7a3a12">— 2010 – 2012</span></li><li><a href="/bosphorus/series/luabat-al-qadar/">لعبة القدر</a> <span style="color:#7a3a12">— 2014 – 2015</span></li><li><a href="/bosphorus/series/al-hufra/">الحفرة</a> <span style="color:#7a3a12">— 2017 – 2021</span></li><li><a href="/bosphorus/series/al-tabib-al-mojiza/">الطبيب المعجزة</a> <span style="color:#7a3a12">— 2019 – 2021</span></li><li><a href="/bosphorus/series/zahrat-al-thalouth/">زهرة الثالوث</a> <span style="color:#7a3a12">— 2019 – 2021</span></li><li><a href="/bosphorus/series/al-awraq-al-mutasakita/">الأوراق المتساقطة</a> <span style="color:#7a3a12">— 2006 – 2010</span></li><li><a href="/bosphorus/series/ismaytuha-feriha/">أسميتها فريحة</a> <span style="color:#7a3a12">— 2011 – 2012</span></li><li><a href="/bosphorus/series/al-tuffaha-al-mamnua/">التفاحة الممنوعة</a> <span style="color:#7a3a12">— 2018 – 2023</span></li></ul>
+    <p class="sitemap-intro">كل صفحات الموقع في مكان واحد: 21 صفحة.</p>
+    <div class="sitemap-cols">
+      <div>
+        <h3>صفحات الموقع</h3>
+        <ul><li><a href="/bosphorus/">الرئيسية</a></li><li><a href="/bosphorus/series/">كل المسلسلات</a></li><li><a href="/bosphorus/about/">عن الموقع</a></li><li><a href="/bosphorus/privacy/">سياسة الخصوصية</a></li><li><a href="/bosphorus/copyright/">حقوق النشر والإبلاغ</a></li><li><a href="/bosphorus/contact/">اتصل بنا</a></li></ul>
+      </div>
+      <div>
+        <h3>صفحات المسلسلات</h3>
+        <ul><li><a href="/bosphorus/series/sanawat-al-dayaa/">سنوات الضياع</a> <span class="yr">2005 – 2006</span></li><li><a href="/bosphorus/series/noor/">نور</a> <span class="yr">2005 – 2007</span></li><li><a href="/bosphorus/series/wadi-al-dhiab/">وادي الذئاب</a> <span class="yr">2003 – 2005</span></li><li><a href="/bosphorus/series/hareem-al-sultan/">حريم السلطان</a> <span class="yr">2011 – 2014</span></li><li><a href="/bosphorus/series/al-ishq-al-mamnou/">العشق الممنوع</a> <span class="yr">2008 – 2010</span></li><li><a href="/bosphorus/series/ezel/">أزل</a> <span class="yr">2009 – 2011</span></li><li><a href="/bosphorus/series/ala-marr-al-zaman/">على مر الزمان</a> <span class="yr">2010 – 2013</span></li><li><a href="/bosphorus/series/fatmagul/">ما ذنب فاطمة جول؟</a> <span class="yr">2010 – 2012</span></li><li><a href="/bosphorus/series/luabat-al-qadar/">لعبة القدر</a> <span class="yr">2014 – 2015</span></li><li><a href="/bosphorus/series/al-hufra/">الحفرة</a> <span class="yr">2017 – 2021</span></li><li><a href="/bosphorus/series/al-tabib-al-mojiza/">الطبيب المعجزة</a> <span class="yr">2019 – 2021</span></li><li><a href="/bosphorus/series/zahrat-al-thalouth/">زهرة الثالوث</a> <span class="yr">2019 – 2021</span></li><li><a href="/bosphorus/series/al-awraq-al-mutasakita/">الأوراق المتساقطة</a> <span class="yr">2006 – 2010</span></li><li><a href="/bosphorus/series/ismaytuha-feriha/">أسميتها فريحة</a> <span class="yr">2011 – 2012</span></li><li><a href="/bosphorus/series/al-tuffaha-al-mamnua/">التفاحة الممنوعة</a> <span class="yr">2018 – 2023</span></li></ul>
+      </div>
     </div>
   </section>
 </div>
